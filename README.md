@@ -2,6 +2,7 @@
 
 Shared recipes with macros (per 100 g cooked and per serving). Synced from Patricia's health vault.
 
+- [Air Fryer Honey Mustard Chicken Sausage & Veggies](Air%20Fryer%20Honey%20Mustard%20Chicken%20Sausage%20%26%20Veggies.md)
 - [Air Fryer Malibu Chicken Thighs and Potatoes](Air%20Fryer%20Malibu%20Chicken%20Thighs%20and%20Potatoes.md)
 - [Beefy Tteokbokki](Beefy%20Tteokbokki.md)
 - [Extra Special Cheddar Bay Biscuits](Extra%20Special%20Cheddar%20Bay%20Biscuits.md)
