@@ -219,3 +219,7 @@ Use to convert cooked weights back to raw for logging. Air fried unless noted.
 - About 5 servings per container. Serving 3/4 cup (170 g): 90 kcal, 18P / 5C / 0F, 0 g fiber, 5 g sugar (0 g added), 10 mg cholesterol, 65 mg sodium, 200 mg calcium, 260 mg potassium.
 - Per 100 g: ~53 kcal, 10.6P / 2.9C / 0F.
 - Ingredients: Grade A pasteurized skimmed milk, live active cultures. Consume within 5 days of opening. Source: package photo, saved 2026-11-28.
+
+## Ha's Apple Farm Peach Jam (Tehachapi farmers market, 11 oz / 312 g jar)
+No nutrition label. Ingredients: peach, sugar, fruit pectin. Estimated like standard peach jam at ~2.5 kcal/g.
+Per 10 g (estimate): 25 kcal, 0 P / 6.7 C / 0 F, ~0.1 g fiber. Saved 2026-12-01.
