@@ -234,3 +234,8 @@ For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and 
 - 30 mL (2 Tbsp) = 20 kcal, 0P / 0C / 2F. Contains milk derivative (sodium caseinate); sweetened with sucralose + acesulfame K.
 - Added Dec 2, 2026. Patricia's verdict: way too sweet, probably won't use again.
 
+## Orion Turtle Chips, Mexican Street Corn
+- Serving about 23 chips (30 g): 180 kcal, 12 g fat (5 sat), 15 g carbs (0 fiber, 4 g sugar, 4 g added), <1 g protein, 500 mg sodium.
+- Per chip ≈ 1.3 g, 7.8 kcal. 5 chips ≈ 39 kcal, 0.2P / 3.3C / 2.6F.
+- Contains wheat, soy, milk. Made in a facility that also handles egg, peanut, shellfish, fish (no almond/tree nut listed on the visible label). Added Dec 2, 2026.
+
