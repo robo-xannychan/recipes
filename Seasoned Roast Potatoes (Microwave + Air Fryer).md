@@ -30,3 +30,5 @@ Quick portions: 200 g ≈ 219 kcal, 5.9P / 47.2C / 1.7F, 6.7 g fiber; 267 g (1/3
 Per serving: 1/2 batch ≈ 437 kcal, 11.8P / 94.4C / 3.4F, 13.5 g fiber; 1/3 batch ≈ 291 kcal, 7.9P / 62.9C / 2.3F, 9.0 g fiber.
 
 Notes: first made 2026-12-01 (recipe by Patricia). Potato type not specified; USDA raw potato with skin used (77 kcal/100 g).
+
+Potatoes only (no beans), cooked: ~133 kcal · 3.3P / 28.7C / 1.0F · 3.5 g fiber per 100 g. Leftovers Dec 1: 290 g ≈ 387 kcal, 9.5P / 83.2C / 3.0F, 10.1 g fiber.
