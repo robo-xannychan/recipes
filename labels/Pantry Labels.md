@@ -228,3 +228,9 @@ Per 10 g (estimate): 25 kcal, 0 P / 6.7 C / 0 F, ~0.1 g fiber. Saved 2026-12-01.
 Label: serving 1/4 tsp (1 g), 198 servings. 0 kcal, 0 F, 190 mg sodium (8% DV), 0 C, 0 P per serving (label rounds down).
 Ingredients: salt, cane sugar, spices (including basil), brown sugar, paprika, garlic, chili pepper, sunflower oil, cane molasses. Gluten free.
 For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and ~190 mg sodium per gram, so 10 g ≈ 10 kcal, 2.5 g carbs, ~1,900 mg sodium. Saved 2026-12-01.
+
+## Coffee mate Zero Sugar Hazelnut creamer (Nestlé, 32 fl oz / 946 mL)
+- Serving 1 Tbsp (15 mL): 10 kcal, 1 g fat (0 sat, 0.5 g mono), 0 g carbs, 0 g sugar, 0 g protein, 5 mg sodium.
+- 30 mL (2 Tbsp) = 20 kcal, 0P / 0C / 2F. Contains milk derivative (sodium caseinate); sweetened with sucralose + acesulfame K.
+- Added Dec 2, 2026.
+
