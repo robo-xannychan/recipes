@@ -1,6 +1,6 @@
 # Seasoned Roast Potatoes & Green Beans (Microwave + Air Fryer)
 
-**Serves:** 2–3 · **Raw potatoes:** 957 g (~2 lb) · **Cooked yield:** TBD (weigh after air frying, then use per-100 g numbers)
+**Serves:** 2–3 · **Raw potatoes:** 957 g (~2 lb) · **Cooked yield:** 800 g (potatoes + green beans)
 
 ## Ingredients
 | Ingredient | Amount | kcal | P | C | F | Fiber |
@@ -23,7 +23,9 @@ Sodium is roughly 1,600 mg from salt plus ~1,900 mg from the rub, so about 3,500
 4. Air fry at 380 °F for 10–20 min, adding the green beans for the last 5 min.
 
 ## Per 100 g cooked
-TBD once the final weight is in.
+**109 kcal · 3.0 g protein · 23.6 g carbs · 0.9 g fat · 3.4 g fiber**
+
+Quick portions: 200 g ≈ 219 kcal, 5.9P / 47.2C / 1.7F, 6.7 g fiber; 267 g (1/3) ≈ 291 kcal.
 
 Per serving: 1/2 batch ≈ 437 kcal, 11.8P / 94.4C / 3.4F, 13.5 g fiber; 1/3 batch ≈ 291 kcal, 7.9P / 62.9C / 2.3F, 9.0 g fiber.
 
