@@ -232,5 +232,5 @@ For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and 
 ## Coffee mate Zero Sugar Hazelnut creamer (Nestlé, 32 fl oz / 946 mL)
 - Serving 1 Tbsp (15 mL): 10 kcal, 1 g fat (0 sat, 0.5 g mono), 0 g carbs, 0 g sugar, 0 g protein, 5 mg sodium.
 - 30 mL (2 Tbsp) = 20 kcal, 0P / 0C / 2F. Contains milk derivative (sodium caseinate); sweetened with sucralose + acesulfame K.
-- Added Dec 2, 2026.
+- Added Dec 2, 2026. Patricia's verdict: way too sweet, probably won't use again.
 
