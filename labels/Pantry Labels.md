@@ -223,3 +223,8 @@ Use to convert cooked weights back to raw for logging. Air fried unless noted.
 ## Ha's Apple Farm Peach Jam (Tehachapi farmers market, 11 oz / 312 g jar)
 No nutrition label. Ingredients: peach, sugar, fruit pectin. Estimated like standard peach jam at ~2.5 kcal/g.
 Per 10 g (estimate): 25 kcal, 0 P / 6.7 C / 0 F, ~0.1 g fiber. Saved 2026-12-01.
+
+## Traeger Rub, Brown Sugar, Paprika & Garlic (7 oz / 198 g shaker)
+Label: serving 1/4 tsp (1 g), 198 servings. 0 kcal, 0 F, 190 mg sodium (8% DV), 0 C, 0 P per serving (label rounds down).
+Ingredients: salt, cane sugar, spices (including basil), brown sugar, paprika, garlic, chili pepper, sunflower oil, cane molasses. Gluten free.
+For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and ~190 mg sodium per gram, so 10 g ≈ 10 kcal, 2.5 g carbs, ~1,900 mg sodium. Saved 2026-12-01.
