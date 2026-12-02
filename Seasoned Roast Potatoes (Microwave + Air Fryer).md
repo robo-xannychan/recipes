@@ -1,6 +1,6 @@
 # Seasoned Roast Potatoes (Microwave + Air Fryer)
 
-**Raw potatoes:** 957 g (~2 lb) · **Cooked yield:** TBD (weigh after air frying, then use per-100 g numbers)
+**Serves:** 2–3 · **Raw potatoes:** 957 g (~2 lb) · **Cooked yield:** TBD (weigh after air frying, then use per-100 g numbers)
 
 ## Ingredients
 | Ingredient | Amount | kcal | P | C | F | Fiber |
@@ -23,5 +23,7 @@ Sodium is roughly 1,600 mg from salt plus ~1,900 mg from the rub, so about 3,500
 
 ## Per 100 g cooked
 TBD once the final weight is in.
+
+Per serving: 1/2 batch ≈ 404 kcal, 9.9P / 86.8C / 3.2F, 10.5 g fiber; 1/3 batch ≈ 269 kcal, 6.6P / 57.9C / 2.1F, 7.0 g fiber.
 
 Notes: first made 2026-12-01 (recipe by Patricia). Potato type not specified; USDA raw potato with skin used (77 kcal/100 g).
