@@ -15,10 +15,12 @@ Variation of [[Food/Recipes/Taco Beef with Southwest Veggies|Taco Beef with Sout
 | Scallions | 45 g | 14 | 1 | 3 | 0 | 1 |
 | Garlic powder (instead of minced garlic; ~1 tsp, est.) | ~3 g | 10 | 0.5 | 2.2 | 0 | 0.3 |
 | Traeger Rub, Brown Sugar, Paprika & Garlic | ~1 tbsp (~8 g, est.) | 8 | 0 | 2 | 0 | 0 |
+| Chili flakes | pinch (amount not measured) | ~0 | 0 | 0 | 0 | 0 |
+| MSG | pinch (amount not measured) | 0 | 0 | 0 | 0 | 0 |
 | **Total** | | **~1,230** | **~131** | **~61** | **~44.5** | **~8.2** |
 
 ## Method
-Brown and drain the beef, add the broth, taco seasoning, garlic powder and Traeger rub, then stir in the veggie blend, cabbage and scallions and simmer until the liquid reduces.
+Brown and drain the beef, add the broth, taco seasoning, garlic powder, Traeger rub, chili flakes and MSG, then stir in the veggie blend, cabbage and scallions and simmer until the liquid reduces.
 
 ## Per 100 g cooked
 **133 kcal · 14.2 g protein · 6.6 g carbs · 4.8 g fat · 0.9 g fiber**
