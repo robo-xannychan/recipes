@@ -239,3 +239,7 @@ For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and 
 - Per chip ≈ 1.3 g, 7.8 kcal. 5 chips ≈ 39 kcal, 0.2P / 3.3C / 2.6F.
 - Contains wheat, soy, milk. Made in a facility that also handles egg, peanut, shellfish, fish (no almond/tree nut listed on the visible label). Added Dec 2, 2026.
 
+
+## Coffee mate Original powdered creamer (Nestlé)
+- Serving: 1 tsp (2 g) = 10 kcal · 0P / 1C / 0.5F (standard label values).
+- Patricia's usual: 2 spoons (~2 tsp, 4 g) in ~10 oz office coffee = ~20 kcal · 2C / 1F. Added Dec 3, 2026.
