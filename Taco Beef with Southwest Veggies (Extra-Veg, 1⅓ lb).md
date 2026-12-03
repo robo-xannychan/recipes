@@ -2,7 +2,7 @@
 
 Variation of [[Food/Recipes/Taco Beef with Southwest Veggies|Taco Beef with Southwest Veggies]] for the smaller 1⅓ lb pack of beef, with more veggies. First made Dec 2, 2026.
 
-**Cooked yield:** _TBD — weigh the finished batch_
+**Cooked yield:** 925 g (weigh portions on the scale)
 
 ## Ingredients
 | Ingredient | Amount | kcal | P | C | F | Fiber |
@@ -21,6 +21,10 @@ Variation of [[Food/Recipes/Taco Beef with Southwest Veggies|Taco Beef with Sout
 Brown and drain the beef, add the broth, taco seasoning, garlic powder and Traeger rub, then stir in the veggie blend, cabbage and scallions and simmer until the liquid reduces.
 
 ## Per 100 g cooked
-_TBD once the cooked weight is known._
+**133 kcal · 14.2 g protein · 6.6 g carbs · 4.8 g fat · 0.9 g fiber**
+
+Quick portions:
+- 150 g: 200 kcal, 21P / 10C / 7F
+- 200 g: 266 kcal, 28P / 13C / 10F
 
 Notes: high sodium (taco seasoning + Traeger rub). Garlic powder and Traeger amounts are estimates.
