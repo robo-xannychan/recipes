@@ -27,6 +27,7 @@ Per slice (~17 g): 20 kcal, 3.3 P / 0.3 C / 0.5 F. Per 10 g: 11.8 kcal, 1.96 P /
 Per 10 g: 11 kcal, 1.9 P / 0.3 C / 0.3 F. Saved 2026-11-17.
 
 ## Chobani nonfat plain Greek yogurt
+**Patricia's default plain Greek yogurt as of Dec 4, 2026 (replaces Fage 0% as the pantry staple).**
 Serving 170 g (¾ cup, as logged Nov 16): 90 kcal, 16 P / 6 C / 0 F, 6 g sugar.
 Per 10 g: 5.3 kcal, 0.94 P / 0.35 C / 0 F.
 No package photo on file; this is the 170 g serving used Nov 16 (Nov 17's 175 g was scaled to 93 kcal, 16.5 P / 6 C). Saved 2026-11-17.
