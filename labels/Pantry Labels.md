@@ -273,6 +273,11 @@ Per 100 g: 50 kcal, 1.1 P / 12.0 C / 0.4 F, 3.9 g fiber. Averaged from USDA raw 
 ## Fuyu persimmon (fresh, Japanese)
 Per 100 g: 70 kcal, 0.6 P / 18.6 C / 0.2 F, 3.6 g fiber, 12.5 g sugar. USDA raw Japanese persimmon. Saved 2026-12-05.
 
+## Trader Joe's Kung Pao Chicken (frozen)
+Serving 1 cup (150 g: 115 g entree + 35 g / 2 Tbsp sauce), about 4 servings per container: 240 kcal, 24 P / 17 C / 10 F (2 sat, 0 trans), 2 g fiber, 8 g sugar, 690 mg sodium, 90 mg cholesterol. Per 100 g as served: 160 kcal, 16.0P / 11.3C / 6.7F, 1.3 g fiber.
+Packets: chicken dark meat chunks (battered), vegetables (green/red bell pepper, onion, fried dry chili, water chestnut), fried peanuts, sauce. The label doesn't say whether the peanut packet is in the serving; if it's added, count it separately (peanuts ≈ 6 kcal/g).
+Contains eggs, soy, wheat, peanuts. From label photo, saved 2026-12-05.
+
 ## Hawaiian sandwich bread (Bimbo Bakeries USA, sliced loaf)
 Serving 1 slice (38 g), 15 slices per loaf: 110 kcal, 3 P / 20 C / 1.5 F (0 g sat, 0 trans, 0.5 g poly, 0 g mono), 1 g fiber, 3 g sugar (3 g added), 0 mg cholesterol, 180 mg sodium. Iron 1 mg, calcium 6 mg, potassium 35 mg; thiamin 0.14 mg, riboflavin 0.10 mg, niacin 1.5 mg, folate 70 mcg DFE.
 Per 10 g: 29 kcal, 0.79 P / 5.3 C / 0.39 F, 0.26 g fiber.
