@@ -15,6 +15,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Taco Beef with Southwest Veggies](Taco%20Beef%20with%20Southwest%20Veggies.md)
 - [Taco Beef, Pepper & Scallion Egg Scramble](Taco%20Beef%2C%20Pepper%20%26%20Scallion%20Egg%20Scramble.md)
 - [Tamale Pie](Tamale%20Pie.md)
+- [Trader Joe's Kung Pao Chicken (Half Sauce, Peanuts Optional)](Trader%20Joe%27s%20Kung%20Pao%20Chicken%20%28Half%20Sauce%2C%20Peanuts%20Optional%29.md)
 
 ## Nutrition labels
 
