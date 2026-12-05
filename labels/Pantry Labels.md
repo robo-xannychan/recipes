@@ -261,3 +261,8 @@ Ingredients: broccoli, soybean oil, rice flour, sea salt, parmesan cheese, garli
 
 ## Chobani 20g Protein Greek Yogurt Drink, Mixed Berry Vanilla (lactose free)
 1 bottle (10 fl oz / 296 mL): 170 kcal, 20 P / 14 C / 3 F (2 sat), <1 g fiber, 11 g sugar (0 added), 120 mg sodium, 20 mg cholesterol, 320 mg calcium, 420 mg potassium, 2.1 mcg B12. Zero added sugar; probiotics. From label photo, saved 2026-12-04.
+
+## Potatoes O'Brien, frozen (Better Living Brands / Signature Select)
+Serving 2/3 cup (84 g frozen), about 6 servings per container: 60 kcal, 1 P / 14 C / 0 F, 1 g fiber, 1 g sugar (0 added), 0 mg sodium, 240 mg potassium.
+Ingredients: potatoes, onions, red peppers, green peppers, disodium dihydrogen pyrophosphate (color retention), dextrose.
+Cook loss: 215 g frozen cooked down to 100 g (Dec 5, 2026), so 100 g cooked ≈ 154 kcal, 2.6P / 35.8C / 0F, 2.6 g fiber. Saved 2026-12-05, from package photo.
