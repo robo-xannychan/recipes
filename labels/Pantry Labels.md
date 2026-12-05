@@ -252,3 +252,9 @@ For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and 
 
 ## Rice Krispies Treats, Homestyle (individually wrapped bar)
 1 bar (33 g): 130 kcal, <1 P / 26 C / 3 F (1 g sat, 0 trans), 0 g fiber, 13 g sugar (12 g added), 135 mg sodium, 0 mg cholesterol. Fat-light quick carb; works as a pre-lift snack. From label photo, saved 2026-12-04.
+
+## Green Giant seasoned broccoli with parmesan (frozen microwave bag)
+Serving 1¼ cup frozen (85 g) / ½ cup prepared; 3 servings per bag.
+Per serving: 50 kcal, 3 P / 6 C / 2.5 F (0 sat), 2 g fiber, 2 g sugar (0 added), 320 mg sodium.
+Whole bag: 150 kcal, 9 P / 18 C / 7 F (1.5 sat), 7 g fiber, 5 g sugar (0 added), 960 mg sodium, 160 mg calcium, 2.4 mg iron, 840 mg potassium.
+Ingredients: broccoli, soybean oil, rice flour, sea salt, parmesan cheese, garlic powder, natural flavors, salt, spices, buttermilk, dried red bell pepper, lactic acid. Contains milk. From label photo, saved 2026-12-04.
