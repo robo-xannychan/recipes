@@ -129,6 +129,11 @@ Dressing is a Southwest ranch; high in fat. Source: bag label photo. Saved 2026-
 2 scoops (14.4 g, her usual): 10 kcal, 0 P / 2 C / 0 F, 40 mg sodium, 6 g citrulline, 3.2 g beta-alanine, 250 mg caffeine.
 Source: tub label photo. Saved 2026-11-17.
 
+## Momo Pre-Workout, Yuzu Sour
+Started Dec 4, 2026. 1 scoop (7.2 g): 5 kcal, 0.5 C, 25 mg calcium, 25 mg sodium, 3 g L-citrulline, 1.6 g beta-alanine, 125 mg L-theanine, 125 mg caffeine (green coffee bean), 50 mg cognatiQ, 25 mg Senactiv, 25 mg AstraGin.
+2 scoops (14.4 g, her usual): 10 kcal, 0 P / 1 C / 0 F, 50 mg sodium, 6 g citrulline, 3.2 g beta-alanine, 250 mg L-theanine, 250 mg caffeine. 20 servings of 2 scoops per tub.
+Sweetened with sucralose and acesulfame K. Source: label photo. Saved 2026-12-04.
+
 ## Welch's Fruit Snacks (mixed fruit)
 1 pouch (22.7 g): 70 kcal, 1P / 17C / 0F, 10 g sugar (8 g added), 0 mg sodium, 0 g fiber. Fat-free fast carbs; good pre-lift snack.
 
