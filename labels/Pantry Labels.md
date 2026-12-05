@@ -277,3 +277,8 @@ Per 100 g: 70 kcal, 0.6 P / 18.6 C / 0.2 F, 3.6 g fiber, 12.5 g sugar. USDA raw 
 Serving 1 slice (38 g), 15 slices per loaf: 110 kcal, 3 P / 20 C / 1.5 F (0 g sat, 0 trans, 0.5 g poly, 0 g mono), 1 g fiber, 3 g sugar (3 g added), 0 mg cholesterol, 180 mg sodium. Iron 1 mg, calcium 6 mg, potassium 35 mg; thiamin 0.14 mg, riboflavin 0.10 mg, niacin 1.5 mg, folate 70 mcg DFE.
 Per 10 g: 29 kcal, 0.79 P / 5.3 C / 0.39 F, 0.26 g fiber.
 Ingredients: enriched wheat flour (flour, malted barley flour, reduced iron, niacin, thiamin mononitrate, riboflavin, folic acid), water, sugar, yeast, vegetable oil (soybean), wheat gluten, salt, natural flavors, potato flakes; 0.5% or less of cultured wheat flour, soy lecithin, citric acid, corn flour, reb A (stevia leaf sweetener), annatto & turmeric (color), enzymes. Contains wheat, soy. Made in a bakery that may also use milk, hazelnuts, sesame. Saved 2026-12-05, from package photo (Mikey).
+
+## Ghost Energy, Peach (16 fl oz can)
+1 can: 10 kcal, 0 P / 2 C / 0 F, 0 g sugar (0 added), 0 fiber, 30 mg sodium. Vitamin C 90 mg, niacin 16 mg, B6 1.7 mg, B12 2.4 mcg (100% DV each).
+Per can actives: 200 mg natural caffeine (from coffee bean), 1,000 mg Carnipure L-carnitine L-tartrate, 1,000 mg taurine, 150 mg alpha-GPC (50%), 100 mg NeuroFactor coffee fruit extract, 25 mg AstraGin.
+Sweetened with sucralose and acesulfame potassium; contains no fruit juice. Vegan, gluten free, zero sugar. Saved 2026-12-05, from can photo (Mikey).
