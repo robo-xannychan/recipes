@@ -244,3 +244,6 @@ For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and 
 ## Coffee mate Original powdered creamer (Nestlé)
 - Serving: 1 tsp (2 g) = 10 kcal · 0P / 1C / 0.5F (standard label values).
 - Patricia's usual: 2 spoons (~2 tsp, 4 g) in ~10 oz office coffee = ~20 kcal · 2C / 1F. Added Dec 3, 2026.
+
+## Rice Krispies Treats, Homestyle (individually wrapped bar)
+1 bar (33 g): 130 kcal, <1 P / 26 C / 3 F (1 g sat, 0 trans), 0 g fiber, 13 g sugar (12 g added), 135 mg sodium, 0 mg cholesterol. Fat-light quick carb; works as a pre-lift snack. From label photo, saved 2026-12-04.
