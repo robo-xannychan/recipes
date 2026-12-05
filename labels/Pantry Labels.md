@@ -258,3 +258,6 @@ Serving 1¼ cup frozen (85 g) / ½ cup prepared; 3 servings per bag.
 Per serving: 50 kcal, 3 P / 6 C / 2.5 F (0 sat), 2 g fiber, 2 g sugar (0 added), 320 mg sodium.
 Whole bag: 150 kcal, 9 P / 18 C / 7 F (1.5 sat), 7 g fiber, 5 g sugar (0 added), 960 mg sodium, 160 mg calcium, 2.4 mg iron, 840 mg potassium.
 Ingredients: broccoli, soybean oil, rice flour, sea salt, parmesan cheese, garlic powder, natural flavors, salt, spices, buttermilk, dried red bell pepper, lactic acid. Contains milk. From label photo, saved 2026-12-04.
+
+## Chobani 20g Protein Greek Yogurt Drink, Mixed Berry Vanilla (lactose free)
+1 bottle (10 fl oz / 296 mL): 170 kcal, 20 P / 14 C / 3 F (2 sat), <1 g fiber, 11 g sugar (0 added), 120 mg sodium, 20 mg cholesterol, 320 mg calcium, 420 mg potassium, 2.1 mcg B12. Zero added sugar; probiotics. From label photo, saved 2026-12-04.
