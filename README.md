@@ -19,3 +19,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 ## Nutrition labels
 
 - [Pantry Labels](labels/Pantry%20Labels.md): label macros for foods we eat regularly
+
+## Daily logs
+
+- [Mikey](log/Mikey): per-day portions and macros, one file per day

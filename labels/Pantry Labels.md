@@ -266,3 +266,9 @@ Ingredients: broccoli, soybean oil, rice flour, sea salt, parmesan cheese, garli
 Serving 2/3 cup (84 g frozen), about 6 servings per container: 60 kcal, 1 P / 14 C / 0 F, 1 g fiber, 1 g sugar (0 added), 0 mg sodium, 240 mg potassium.
 Ingredients: potatoes, onions, red peppers, green peppers, disodium dihydrogen pyrophosphate (color retention), dextrose.
 Cook loss: 215 g frozen cooked down to 100 g (Dec 5, 2026), so 100 g cooked ≈ 154 kcal, 2.6P / 35.8C / 0F, 2.6 g fiber. Saved 2026-12-05, from package photo.
+
+## Mixed berries, blueberries + blackberries (fresh, ~50/50)
+Per 100 g: 50 kcal, 1.1 P / 12.0 C / 0.4 F, 3.9 g fiber. Averaged from USDA raw blueberries (57 kcal, 0.7P/14.5C/0.3F, 2.4 fiber) and blackberries (43 kcal, 1.4P/9.6C/0.5F, 5.3 fiber). Saved 2026-12-05.
+
+## Fuyu persimmon (fresh, Japanese)
+Per 100 g: 70 kcal, 0.6 P / 18.6 C / 0.2 F, 3.6 g fiber, 12.5 g sugar. USDA raw Japanese persimmon. Saved 2026-12-05.
