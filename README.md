@@ -23,3 +23,9 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 ## Daily logs
 
 - [Mikey](log/Mikey): per-day portions and macros, one file per day
+
+## How this repo works
+
+- **Pantry labels** (`labels/Pantry Labels.md`) sync both ways with Patricia's health vault. Anyone can add a product; pull first, and add rather than overwrite.
+- **Mikey's recipes and logs** (`log/Mikey/` and any recipe he adds) are his. Patricia's bots don't edit them.
+- **Changes to Patricia's existing recipes** come through RecipeBot or HealthBot as a new recipe or a named variation, never as edits to the original.
