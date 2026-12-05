@@ -13,6 +13,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Stovetop Cornbread Stuffing](Stovetop%20Cornbread%20Stuffing.md)
 - [Taco Beef with Southwest Veggies (Extra-Veg, 1⅓ lb)](Taco%20Beef%20with%20Southwest%20Veggies%20%28Extra-Veg%2C%201%E2%85%93%20lb%29.md)
 - [Taco Beef with Southwest Veggies](Taco%20Beef%20with%20Southwest%20Veggies.md)
+- [Taco Beef, Pepper & Scallion Egg Scramble](Taco%20Beef%2C%20Pepper%20%26%20Scallion%20Egg%20Scramble.md)
 - [Tamale Pie](Tamale%20Pie.md)
 
 ## Nutrition labels
