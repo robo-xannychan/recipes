@@ -288,3 +288,6 @@ Ingredients: enriched wheat flour (flour, malted barley flour, reduced iron, nia
 1 can: 10 kcal, 0 P / 2 C / 0 F, 0 g sugar (0 added), 0 fiber, 30 mg sodium. Vitamin C 90 mg, niacin 16 mg, B6 1.7 mg, B12 2.4 mcg (100% DV each).
 Per can actives: 200 mg natural caffeine (from coffee bean), 1,000 mg Carnipure L-carnitine L-tartrate, 1,000 mg taurine, 150 mg alpha-GPC (50%), 100 mg NeuroFactor coffee fruit extract, 25 mg AstraGin.
 Sweetened with sucralose and acesulfame potassium; contains no fruit juice. Vegan, gluten free, zero sugar. Saved 2026-12-05, from can photo (Mikey).
+
+## Local Hive So Cal Honey (raw & unfiltered)
+Serving 1 Tbsp (21 g), about 22 servings per bottle: 60 kcal, 0 P / 17 C / 0 F, 17 g sugar (17 g added), 0 mg sodium. Ingredients: honey (U.S. Grade A, strained). Packed by Rice's Honey, Greeley, CO. Per 10 g: 28.6 kcal, 8.1 C. From label photo, saved 2026-12-05.
