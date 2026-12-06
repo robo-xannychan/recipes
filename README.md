@@ -3,6 +3,7 @@
 Shared recipes with macros (per 100 g cooked and per serving). Synced from Patricia's health vault.
 
 - [Air Fryer Honey Mustard Chicken Sausage & Veggies](Air%20Fryer%20Honey%20Mustard%20Chicken%20Sausage%20%26%20Veggies.md)
+- [Air Fryer Honey Mustard Hot Italian Chicken Sausage & Veggies (Cabbage Variation)](Air%20Fryer%20Honey%20Mustard%20Hot%20Italian%20Chicken%20Sausage%20%26%20Veggies%20%28Cabbage%20Variation%29.md)
 - [Air Fryer Malibu Chicken Thighs and Potatoes](Air%20Fryer%20Malibu%20Chicken%20Thighs%20and%20Potatoes.md)
 - [Beefy Tteokbokki](Beefy%20Tteokbokki.md)
 - [Canadian Bacon Pepper Scallion Egg Scramble](Canadian%20Bacon%20Pepper%20Scallion%20Egg%20Scramble.md)
