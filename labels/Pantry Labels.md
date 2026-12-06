@@ -143,6 +143,7 @@ Sweetened with sucralose and acesulfame K. Source: label photo. Saved 2026-12-04
 |---|---|---|---|---|---|---|
 | Signature Select Sweetened Caramel Corn Rice Cakes | 1 cake (13 g) | 50 | <1/11/0 | 0 g | 25 mg | 3 g sugar (all added); ~14 per bag. Good fat-free pre-lift carb |
 | Cantella's Mild Italian Chicken Sausage | 1 link (91 g) | 160 | 21/1/7 | 0 g | 670 mg | 5 links per 16 oz pack; 2 g sat fat, 0 added sugar |
+| Cantella's Hot Italian Chicken Sausage | 1 link (91 g) | 160 | 21/2/7 | 0 g | 650 mg | 5 links per pack; 2 g sat fat, 0 sugar, 110 mg cholesterol, 378 mg potassium; chicken, spices, paprika, garlic powder, salt, vinegar, natural flavor, in natural pork casing; gluten free, no MSG; from label photo 2026-12-05 |
 | Taylor Farms Green Goddess Power Kit | 1 cup (100 g) | 130 | 7/9/8 | 2 g | 320 mg | Whole bag (~310 g): 400 kcal, 21/29/24, 7 g fiber, 990 mg sodium |
 | Taylor Farms Caesar Power Kit | 1 cup (100 g) | 110 | 7/7/7 | 2 g | 320 mg | Whole bag (10.95 oz): 340 kcal, 21/21/21, 7 g fiber, 990 mg sodium |
 
