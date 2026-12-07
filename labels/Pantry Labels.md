@@ -291,3 +291,7 @@ Sweetened with sucralose and acesulfame potassium; contains no fruit juice. Vega
 
 ## Local Hive So Cal Honey (raw & unfiltered)
 Serving 1 Tbsp (21 g), about 22 servings per bottle: 60 kcal, 0 P / 17 C / 0 F, 17 g sugar (17 g added), 0 mg sodium. Ingredients: honey (U.S. Grade A, strained). Packed by Rice's Honey, Greeley, CO. Per 10 g: 28.6 kcal, 8.1 C. From label photo, saved 2026-12-05.
+
+## Trader Joe's Soft & Juicy Mandarins (dried fruit, 6 oz / 170 g bag)
+Serving 12 pieces (40 g), about 4 servings per bag: 140 kcal, 0 P / 36 C / 0 F, 2 g fiber, 30 g sugar (13 g added), 75 mg sodium. Calcium 30 mg, iron 0.5 mg, potassium 30 mg. Ingredients: mandarin orange segments, sugar, sulfur dioxide (for freshness). Product of Thailand; may contain seeds.
+Per 10 g (about 3 pieces): 35 kcal, 9.0 C, 0.5 g fiber. Saved 2026-12-06, from package photo.
