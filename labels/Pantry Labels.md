@@ -295,3 +295,9 @@ Serving 1 Tbsp (21 g), about 22 servings per bottle: 60 kcal, 0 P / 17 C / 0 F, 
 ## Trader Joe's Soft & Juicy Mandarins (dried fruit, 6 oz / 170 g bag)
 Serving 12 pieces (40 g), about 4 servings per bag: 140 kcal, 0 P / 36 C / 0 F, 2 g fiber, 30 g sugar (13 g added), 75 mg sodium. Calcium 30 mg, iron 0.5 mg, potassium 30 mg. Ingredients: mandarin orange segments, sugar, sulfur dioxide (for freshness). Product of Thailand; may contain seeds.
 Per 10 g (about 3 pieces): 35 kcal, 9.0 C, 0.5 g fiber. Saved 2026-12-06, from package photo.
+
+## Blueberries (fresh, raw)
+Per 100 g: 57 kcal, 0.7 P / 14.5 C / 0.3 F, 2.4 g fiber. USDA raw blueberries. Saved 2026-12-07.
+
+## Blackberries (fresh, raw)
+Per 100 g: 43 kcal, 1.4 P / 9.6 C / 0.5 F, 5.3 g fiber. USDA raw blackberries. Saved 2026-12-07.
