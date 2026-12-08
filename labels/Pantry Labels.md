@@ -301,3 +301,8 @@ Per 100 g: 57 kcal, 0.7 P / 14.5 C / 0.3 F, 2.4 g fiber. USDA raw blueberries. S
 
 ## Blackberries (fresh, raw)
 Per 100 g: 43 kcal, 1.4 P / 9.6 C / 0.5 F, 5.3 g fiber. USDA raw blackberries. Saved 2026-12-07.
+
+## Kirkland Signature Organic Nonfat Greek Yogurt (Costco tub, 8 servings per container)
+Serving 3/4 cup (170 g): 100 kcal, 18 P / 8 C / 0 F (0 g sat, 0 trans), 0 g fiber, 5 g sugar (0 g added), 5 mg cholesterol, 60 mg sodium. Vitamin D 0 mcg, calcium 200 mg, iron 0 mg, potassium 220 mg.
+Per 10 g: 5.9 kcal, 1.06 P / 0.47 C / 0 F.
+Ingredients: organic pasteurized nonfat milk, live active cultures (S. thermophilus, L. bulgaricus, L. acidophilus, ...; label partially cut off in photo). Contains milk. Certified organic, gluten-free, product of the USA, distributed by Costco Wholesale. Saved 2026-12-07, from package photo (Mikey).
