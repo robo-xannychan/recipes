@@ -2,7 +2,7 @@
 
 A side that uses up leftover taco beef. First made Dec 8, 2026, as part of a pork chop and sweet potato dinner for two.
 
-**Cooked yield:** weigh the whole pan after cooking, then use the per-batch totals below divided by that weight.
+**Cooked yield:** 277 g (Dec 8, 2026)
 
 ## Ingredients
 | Ingredient | Amount | kcal | P | C | F | Fiber |
@@ -15,9 +15,12 @@ A side that uses up leftover taco beef. First made Dec 8, 2026, as part of a por
 
 Green beans and garlic are USDA raw values.
 
-## How to work out a portion
-Portion macros = batch total × (your portion in g ÷ total cooked weight in g).
-Example: if the pan weighs 380 g cooked and you take 190 g, that's half the batch, so 162 kcal, 13.8 P / 14.8 C / 5.6 F.
+## Per 100 g cooked
+**117 kcal · 9.9 g protein · 10.7 g carbs · 4.0 g fat · 3.0 g fiber**
+
+Quick portions:
+- Half the batch (138 g): 162 kcal, 13.8P / 14.8C / 5.6F, 4.1 g fiber
+- 100 g: 117 kcal, 9.9P / 10.7C / 4.0F
 
 ## Dinner it was served with (Dec 8, 2026)
 Each also includes one third of the 2 tsp of oil (27 kcal, 3 g fat).
