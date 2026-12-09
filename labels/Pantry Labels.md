@@ -302,11 +302,6 @@ Per 100 g: 57 kcal, 0.7 P / 14.5 C / 0.3 F, 2.4 g fiber. USDA raw blueberries. S
 ## Blackberries (fresh, raw)
 Per 100 g: 43 kcal, 1.4 P / 9.6 C / 0.5 F, 5.3 g fiber. USDA raw blackberries. Saved 2026-12-07.
 
-## Kirkland Signature Organic Nonfat Greek Yogurt (Costco tub, 8 servings per container)
-Serving 3/4 cup (170 g): 100 kcal, 18 P / 8 C / 0 F (0 g sat, 0 trans), 0 g fiber, 5 g sugar (0 g added), 5 mg cholesterol, 60 mg sodium. Vitamin D 0 mcg, calcium 200 mg, iron 0 mg, potassium 220 mg.
-Per 10 g: 5.9 kcal, 1.06 P / 0.47 C / 0 F.
-Ingredients: organic pasteurized nonfat milk, live active cultures (S. thermophilus, L. bulgaricus, L. acidophilus, ...; label partially cut off in photo). Contains milk. Certified organic, gluten-free, product of the USA, distributed by Costco Wholesale. Saved 2026-12-07, from package photo (Mikey).
-
 ## Kirkland Signature Chicken Sausage, Parmesan & Cracked Black Pepper (fully cooked, Costco)
 Serving 1 link (76 g), 18 links per 48 oz (1.36 kg) pack: 150 kcal, 14 P / 1 C / 10 F (3 g sat fat), 0 g fiber, 0 g sugar, 640 mg sodium, 65 mg cholesterol, 90 mg calcium, 1 mg iron, 134 mg potassium. Per 100 g: 197 kcal, 18.4 P / 1.3 C / 13.2 F, 842 mg sodium.
 Ingredients: chicken, Parmesan cheese, salt, Parmesan and Romano cheese blend, less than 2% of cracked black pepper, kosher salt, dried citrus pulp, rosemary extract, vinegar, natural pork casing. Contains milk. Gluten-free. Costco item 1775302. Bought Dec 7, 2026 for freezer stock. Saved 2026-12-07, from package photo.
@@ -316,6 +311,14 @@ Per 100 g: 52 kcal, 1.2 P / 11.9 C / 0.7 F, 6.5 g fiber. USDA raw raspberries. S
 
 ## Mixed berries, blueberries + blackberries + raspberries (fresh, ~1/3 each)
 Per 100 g: 51 kcal, 1.1 P / 12.0 C / 0.5 F, 4.7 g fiber. Averaged from the USDA raw values above. Saved 2026-12-09.
+
+## Clif Bar, Caramel Chocolate Chip (68 g bar)
+1 bar (68 g): 260 kcal, 10 P / 43 C / 6 F (2 g sat), 5 g fiber, 17 g sugar (16 g added), 200 mg sodium. Iron 20% DV, magnesium 15% DV. Contains soy, wheat; may contain milk, peanut, tree nuts. Per gram ~3.8 kcal. Saved 2026-12-09, from wrapper photo (Patricia ate 25 g and didn't like it).
+
+## Kirkland Signature Organic Nonfat Greek Yogurt (Costco tub, 8 servings per container)
+Serving 3/4 cup (170 g): 100 kcal, 18 P / 8 C / 0 F (0 g sat, 0 trans), 0 g fiber, 5 g sugar (0 g added), 5 mg cholesterol, 60 mg sodium. Vitamin D 0 mcg, calcium 200 mg, iron 0 mg, potassium 220 mg.
+Per 10 g: 5.9 kcal, 1.06 P / 0.47 C / 0 F.
+Ingredients: organic pasteurized nonfat milk, live active cultures (S. thermophilus, L. bulgaricus, L. acidophilus, ...; label partially cut off in photo). Contains milk. Certified organic, gluten-free, product of the USA, distributed by Costco Wholesale. Saved 2026-12-07, from package photo (Mikey).
 
 ## Kirkland Signature Breaded Chicken Breast Fillets (fully cooked, Costco)
 Serving 1 fillet (138 g), about 10 servings per bag: 210 kcal, 22 P / 12 C / 9 F (1.5 g sat, 0 trans), 1 g fiber, 3 g sugar (3 g added), 70 mg cholesterol, 750 mg sodium, 0 mcg vitamin D, 13 mg calcium, 1 mg iron, 371 mg potassium.
