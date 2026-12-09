@@ -310,3 +310,9 @@ Ingredients: organic pasteurized nonfat milk, live active cultures (S. thermophi
 ## Kirkland Signature Chicken Sausage, Parmesan & Cracked Black Pepper (fully cooked, Costco)
 Serving 1 link (76 g), 18 links per 48 oz (1.36 kg) pack: 150 kcal, 14 P / 1 C / 10 F (3 g sat fat), 0 g fiber, 0 g sugar, 640 mg sodium, 65 mg cholesterol, 90 mg calcium, 1 mg iron, 134 mg potassium. Per 100 g: 197 kcal, 18.4 P / 1.3 C / 13.2 F, 842 mg sodium.
 Ingredients: chicken, Parmesan cheese, salt, Parmesan and Romano cheese blend, less than 2% of cracked black pepper, kosher salt, dried citrus pulp, rosemary extract, vinegar, natural pork casing. Contains milk. Gluten-free. Costco item 1775302. Bought Dec 7, 2026 for freezer stock. Saved 2026-12-07, from package photo.
+
+## Raspberries (fresh, raw)
+Per 100 g: 52 kcal, 1.2 P / 11.9 C / 0.7 F, 6.5 g fiber. USDA raw raspberries. Saved 2026-12-09.
+
+## Mixed berries, blueberries + blackberries + raspberries (fresh, ~1/3 each)
+Per 100 g: 51 kcal, 1.1 P / 12.0 C / 0.5 F, 4.7 g fiber. Averaged from the USDA raw values above. Saved 2026-12-09.
