@@ -8,6 +8,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Beefy Tteokbokki](Beefy%20Tteokbokki.md)
 - [Canadian Bacon Pepper Scallion Egg Scramble](Canadian%20Bacon%20Pepper%20Scallion%20Egg%20Scramble.md)
 - [Extra Special Cheddar Bay Biscuits](Extra%20Special%20Cheddar%20Bay%20Biscuits.md)
+- [Garlic Green Beans with Taco Beef](Garlic%20Green%20Beans%20with%20Taco%20Beef.md)
 - [High-Protein Chicken Fried Rice](High-Protein%20Chicken%20Fried%20Rice.md)
 - [Miso Maple Butter](Miso%20Maple%20Butter.md)
 - [Seasoned Roast Potatoes (Microwave + Air Fryer)](Seasoned%20Roast%20Potatoes%20%28Microwave%20%2B%20Air%20Fryer%29.md)
