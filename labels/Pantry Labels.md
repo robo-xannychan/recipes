@@ -313,7 +313,7 @@ Per 100 g: 52 kcal, 1.2 P / 11.9 C / 0.7 F, 6.5 g fiber. USDA raw raspberries. S
 Per 100 g: 51 kcal, 1.1 P / 12.0 C / 0.5 F, 4.7 g fiber. Averaged from the USDA raw values above. Saved 2026-12-09.
 
 ## Clif Bar, Caramel Chocolate Chip (68 g bar)
-1 bar (68 g): 260 kcal, 10 P / 43 C / 6 F (2 g sat), 5 g fiber, 17 g sugar (16 g added), 200 mg sodium. Iron 20% DV, magnesium 15% DV. Contains soy, wheat; may contain milk, peanut, tree nuts. Per gram ~3.8 kcal. Saved 2026-12-09, from wrapper photo (Patricia ate 25 g and didn't like it).
+1 bar (68 g): 260 kcal, 10 P / 43 C / 6 F (2 g sat), 5 g fiber, 17 g sugar (16 g added), 200 mg sodium. Iron 20% DV, magnesium 15% DV. Contains soy, wheat; may contain milk, peanut, tree nuts. Per gram ~3.8 kcal. Saved 2026-12-09, from wrapper photo (Patricia ate 25 g: not bad, but not worth the macros, at only 10 g protein for 260 kcal).
 
 ## Kirkland Signature Organic Nonfat Greek Yogurt (Costco tub, 8 servings per container)
 Serving 3/4 cup (170 g): 100 kcal, 18 P / 8 C / 0 F (0 g sat, 0 trans), 0 g fiber, 5 g sugar (0 g added), 5 mg cholesterol, 60 mg sodium. Vitamin D 0 mcg, calcium 200 mg, iron 0 mg, potassium 220 mg.
