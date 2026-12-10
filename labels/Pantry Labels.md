@@ -324,3 +324,8 @@ Ingredients: organic pasteurized nonfat milk, live active cultures (S. thermophi
 Serving 1 fillet (138 g), about 10 servings per bag: 210 kcal, 22 P / 12 C / 9 F (1.5 g sat, 0 trans), 1 g fiber, 3 g sugar (3 g added), 70 mg cholesterol, 750 mg sodium, 0 mcg vitamin D, 13 mg calcium, 1 mg iron, 371 mg potassium.
 Per 100 g: 152 kcal, 15.9 P / 8.7 C / 6.5 F, 0.7 g fiber, 543 mg sodium.
 Ingredients (partly cut off in photo): boneless skinless chicken breast with rib meat, water, seasoning (sugar, paprika and celery seed extractive, canola oil, soybean ...), breaded with wheat flour, milk, dried egg whites, baking ...; breading set in vegetable oil. Contains milk, egg, wheat. No hormones (federal regulations). Mikey eats these often at lunch (fillets weigh about 140-160 g each). Saved 2026-12-09, from package photo (Mikey).
+
+## Jack Link's Beef Steak (Slow Cooked & Seasoned, Made with 100% Beef)
+Serving 1 package (28 g): 70 kcal, 9 P / 4 C / 1.5 F (0 g sat, 0 trans), 0 g fiber, 4 g sugar (4 g added), 25 mg cholesterol, 520 mg sodium, 0 vitamin D (0% DV), calcium 2% DV, iron 4% DV, potassium 4% DV.
+Per 100 g: 250 kcal, 32.1 P / 14.3 C / 5.4 F, 0 g fiber.
+Ingredients: beef, brown sugar, fructose, water, salt. Contains 2% or less of: flavors, teriyaki sauce powder (soy sauce [soybeans, salt, wheat], sake), apple cider vinegar, garlic, mustard, ginger, black and white pepper, modified food starch, maltodextrin, sucrose, fructose, orange juice solids, corn syrup solids, hydrolyzed soy protein, pineapple juice solids, maltodextrin, sodium erythorbate, sherry wine solids, sodium nitrite. Contains soy, wheat. Saved 2026-12-10.
