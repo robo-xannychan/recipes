@@ -333,3 +333,7 @@ Ingredients: beef, brown sugar, fructose, water, salt. Contains 2% or less of: f
 ## Trader Joe's Dijon Mustard with White Wine (13 oz / 369 g jar)
 Serving 1 tsp (5 g), about 74 per jar: 10 kcal, 0 P / 0 C / 0.5 F, 105 mg sodium. 1 tbsp (20 g by her scale): 40 kcal, 2 F, 420 mg sodium.
 Ingredients: water, mustard seeds, distilled vinegar, white wine (contains sulfites), salt, citric acid. Product of France. Saved 2026-12-09, from label photo.
+
+## Kirkland Signature Grass-Fed Butter, Salted (8 oz / 227 g bar, Product of Ireland)
+Serving 1 tbsp (14 g), 16 per bar: 100 kcal, 0 P / 0 C / 11 F (7 g sat, 0 trans), 30 mg cholesterol, 100 mg sodium. Per 10 g: 71 kcal, 7.9 F, 71 mg sodium.
+Ingredients: pasteurized cream, salt. Contains milk. 95% grass-fed. Saved 2026-12-09, from label photo.

@@ -6,6 +6,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Air Fryer Honey Mustard Hot Italian Chicken Sausage & Veggies (Cabbage Variation)](Air%20Fryer%20Honey%20Mustard%20Hot%20Italian%20Chicken%20Sausage%20%26%20Veggies%20%28Cabbage%20Variation%29.md)
 - [Air Fryer Malibu Chicken Thighs and Potatoes](Air%20Fryer%20Malibu%20Chicken%20Thighs%20and%20Potatoes.md)
 - [Beefy Tteokbokki](Beefy%20Tteokbokki.md)
+- [Buttered Black Pepper Potatoes](Buttered%20Black%20Pepper%20Potatoes.md)
 - [Canadian Bacon Pepper Scallion Egg Scramble](Canadian%20Bacon%20Pepper%20Scallion%20Egg%20Scramble.md)
 - [Extra Special Cheddar Bay Biscuits](Extra%20Special%20Cheddar%20Bay%20Biscuits.md)
 - [Garlic Green Beans with Taco Beef](Garlic%20Green%20Beans%20with%20Taco%20Beef.md)
