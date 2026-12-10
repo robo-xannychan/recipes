@@ -337,3 +337,7 @@ Ingredients: water, mustard seeds, distilled vinegar, white wine (contains sulfi
 ## Kirkland Signature Grass-Fed Butter, Salted (8 oz / 227 g bar, Product of Ireland)
 Serving 1 tbsp (14 g), 16 per bar: 100 kcal, 0 P / 0 C / 11 F (7 g sat, 0 trans), 30 mg cholesterol, 100 mg sodium. Per 10 g: 71 kcal, 7.9 F, 71 mg sodium.
 Ingredients: pasteurized cream, salt. Contains milk. 95% grass-fed. Saved 2026-12-09, from label photo.
+
+## Vinacafé 3-in-1 Instant Coffee Mix (20 g packet)
+Per packet (20 g): 90 kcal, 1 P / 14 C (13 g sugar) / 2 F (2 g sat), 1 g fiber, 20 mg sodium.
+Ingredients: sugar, non-dairy creamer, instant coffee (14%). Contains milk. Packet has no nutrition panel; values from USDA branded foods (FDC 2119892). Saved 2026-12-10.
