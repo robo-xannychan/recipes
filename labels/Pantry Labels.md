@@ -329,3 +329,7 @@ Ingredients (partly cut off in photo): boneless skinless chicken breast with rib
 Serving 1 package (28 g): 70 kcal, 9 P / 4 C / 1.5 F (0 g sat, 0 trans), 0 g fiber, 4 g sugar (4 g added), 25 mg cholesterol, 520 mg sodium, 0 vitamin D (0% DV), calcium 2% DV, iron 4% DV, potassium 4% DV.
 Per 100 g: 250 kcal, 32.1 P / 14.3 C / 5.4 F, 0 g fiber.
 Ingredients: beef, brown sugar, fructose, water, salt. Contains 2% or less of: flavors, teriyaki sauce powder (soy sauce [soybeans, salt, wheat], sake), apple cider vinegar, garlic, mustard, ginger, black and white pepper, modified food starch, maltodextrin, sucrose, fructose, orange juice solids, corn syrup solids, hydrolyzed soy protein, pineapple juice solids, maltodextrin, sodium erythorbate, sherry wine solids, sodium nitrite. Contains soy, wheat. Saved 2026-12-10.
+
+## Trader Joe's Dijon Mustard with White Wine (13 oz / 369 g jar)
+Serving 1 tsp (5 g), about 74 per jar: 10 kcal, 0 P / 0 C / 0.5 F, 105 mg sodium. 1 tbsp (20 g by her scale): 40 kcal, 2 F, 420 mg sodium.
+Ingredients: water, mustard seeds, distilled vinegar, white wine (contains sulfites), salt, citric acid. Product of France. Saved 2026-12-09, from label photo.
