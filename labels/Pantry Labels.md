@@ -341,3 +341,8 @@ Ingredients: pasteurized cream, salt. Contains milk. 95% grass-fed. Saved 2026-1
 ## Vinacafé 3-in-1 Instant Coffee Mix (20 g packet)
 Per packet (20 g): 90 kcal, 1 P / 14 C (13 g sugar) / 2 F (2 g sat), 1 g fiber, 20 mg sodium.
 Ingredients: sugar, non-dairy creamer, instant coffee (14%). Contains milk. Packet has no nutrition panel; values from USDA branded foods (FDC 2119892). Saved 2026-12-10.
+
+## Creapure Creatine Monohydrate Gummies (brand not shown; blue hexagon gummies, black tub)
+Serving 4 gummies, 30 servings per container: 50 kcal, 9 g total carbohydrate (3% DV), 60 mg sodium (3% DV), 5 g Creapure creatine monohydrate. No protein or fat listed.
+Per gummy: 12.5 kcal, 2.25 g carbs, 1.25 g creatine.
+Ingredients: maltitol, xylitol, water, pectin; less than 2% of natural flavors, citric acid, malic acid, sodium citrate, spirulina (color), organic stevia leaf extract (Reb A), organic tapioca starch. Carbs are mostly sugar alcohols (maltitol, xylitol). Mikey takes these on rest days; 6 gummies (1.5 servings) = 75 kcal, 13.5 g carbs, 7.5 g creatine. Saved 2026-12-10, from package photo (Mikey).
