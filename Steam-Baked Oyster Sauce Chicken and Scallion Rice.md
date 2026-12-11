@@ -38,5 +38,10 @@ Sodium is about 2,100 mg per batch before the added salt and MSG.
 ## Per serving (½ of batch)
 **~641 kcal · 52.9 g protein · 78.9 g carbs · 10.3 g fat · 1.5 g fiber · ~1,050 mg sodium**
 
-> [!note] No cooked weight
-> The cooked batch wasn't weighed on Dec 10, so there are no per-100 g values yet. Next time, weigh the finished casserole (minus the dish) to log by weight.
+## Logging by weight (cooked yields weighed Dec 10, 2026)
+The cooked total was 305 g of chicken and about 600 g of rice. The chicken's numbers include its marinade, and the rice's include the broth and scallions.
+
+| Component | Batch | Cooked | Per 100 g cooked |
+|---|---|---|---|
+| Chicken | 585 kcal, 90.7 P / 7.5 C / 18.7 F, 0.1 fiber | 305 g | **192 kcal · 29.7 P / 2.5 C / 6.1 F** |
+| Rice | 697 kcal, 15.1 P / 150.2 C / 1.8 F, 2.8 fiber | ~600 g | **116 kcal · 2.5 P / 25.0 C / 0.3 F · 0.5 fiber** |
