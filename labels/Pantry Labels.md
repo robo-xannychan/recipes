@@ -350,3 +350,6 @@ Ingredients: beef, brown sugar, fructose, water, salt. Contains 2% or less of: f
 Serving 4 gummies, 30 servings per container: 50 kcal, 9 g total carbohydrate (3% DV), 60 mg sodium (3% DV), 5 g Creapure creatine monohydrate. No protein or fat listed.
 Per gummy: 12.5 kcal, 2.25 g carbs, 1.25 g creatine.
 Ingredients: maltitol, xylitol, water, pectin; less than 2% of natural flavors, citric acid, malic acid, sodium citrate, spirulina (color), organic stevia leaf extract (Reb A), organic tapioca starch. Carbs are mostly sugar alcohols (maltitol, xylitol). Mikey takes these on rest days; 6 gummies (1.5 servings) = 75 kcal, 13.5 g carbs, 7.5 g creatine. Saved 2026-12-10, from package photo (Mikey).
+
+## International Delight Half & Half creamer single (Danone)
+1 container (9 mL): 10 kcal, 0 P / 0 C / 1 F (0.5 g sat), 0 fiber, 0 g sugar, 5 mg sodium, 20 mg calcium. Shelf-stable UHT cup; the one Los Primos Restaurante serves. Values from Danone Food Service label. Saved 2026-12-12.
