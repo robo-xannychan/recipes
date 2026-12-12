@@ -364,3 +364,9 @@ Comes already cooked with water, so just heat it. Ingredients: water, steel cut 
 Per 10 g: 27.5 kcal, 0.75 P / 4.25 C / 0.75 F, 0.42 g fiber.
 Pan-fry from frozen in 1 tsp oil over medium heat until golden on both sides (that oil adds ~40 kcal / 4.5 F); not for microwave.
 Ingredients: unbleached wheat flour, water, green onions, coconut oil, salt, cornstarch, baking powder (sodium acid pyrophosphate, sodium bicarbonate, monocalcium phosphate). Contains wheat, coconut. Product of Taiwan. Saved 2026-12-12, from label photo.
+
+## Trader Joe's Honeycrisp Apple Granola
+12 oz (340 g) bag, about 5 servings. Serving 2/3 cup (62 g): 260 kcal, 5 P / 47 C / 6 F (1 g sat, 0 trans), 5 g fiber, 17 g sugar (12 g added), 0 mg cholesterol, 90 mg sodium. Calcium 30 mg, iron 1.6 mg, potassium 190 mg.
+Snack serving 1/3 cup (31 g): 130 kcal, 3 P / 24 C / 3 F, 2 g fiber, 8 g sugar (6 g added), 45 mg sodium.
+Per 10 g: 42 kcal, 0.81 P / 7.6 C / 0.97 F, 0.81 g fiber.
+Ingredients: rolled oats, cane sugar, dried Honeycrisp apples, brown rice syrup, rice flour, expeller-pressed canola oil, oat syrup solids, honey, molasses, citric acid, salt, barley malt extract, natural flavors, spices (cinnamon, ginger, nutmeg, black pepper, clove), mixed tocopherols. Contains barley (gluten). No almonds in the ingredients, BUT the label warns it is made in a facility that also processes almond, plus soy, sesame, wheat, Brazil nut, cashew, coconut, hazelnut, pecan and walnut (almond cross-contact risk). Parve. Saved 2026-12-12, from label photo.
