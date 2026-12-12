@@ -353,3 +353,8 @@ Ingredients: maltitol, xylitol, water, pectin; less than 2% of natural flavors, 
 
 ## International Delight Half & Half creamer single (Danone)
 1 container (9 mL): 10 kcal, 0 P / 0 C / 1 F (0.5 g sat), 0 fiber, 0 g sugar, 5 mg sodium, 20 mg calcium. Shelf-stable UHT cup; the one Los Primos Restaurante serves. Values from Danone Food Service label. Saved 2026-12-12.
+
+## Trader Joe's Steel Cut Oatmeal (frozen, SKU 83177)
+2 packages per box; 1 package (227 g, cooked) per serving: 170 kcal, 5 P / 33 C / 2.5 F (0.5 g sat, 0 trans), 4 g fiber, 8 g sugar (all added), 0 mg cholesterol, 45 mg sodium. Calcium 30 mg, iron 1.5 mg, potassium 150 mg.
+Whole box (2 packages): 350 kcal, 10 P / 66 C / 5 F, 7 g fiber, 16 g sugar (15 g added), 90 mg sodium.
+Comes already cooked with water, so just heat it. Ingredients: water, steel cut oats, brown sugar, maple syrup, salt. May contain wheat. Product of Canada. Saved 2026-12-12, from label photo; trying it as an alternative to Better Oats.
