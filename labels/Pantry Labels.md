@@ -370,3 +370,8 @@ Ingredients: unbleached wheat flour, water, green onions, coconut oil, salt, cor
 Snack serving 1/3 cup (31 g): 130 kcal, 3 P / 24 C / 3 F, 2 g fiber, 8 g sugar (6 g added), 45 mg sodium.
 Per 10 g: 42 kcal, 0.81 P / 7.6 C / 0.97 F, 0.81 g fiber.
 Ingredients: rolled oats, cane sugar, dried Honeycrisp apples, brown rice syrup, rice flour, expeller-pressed canola oil, oat syrup solids, honey, molasses, citric acid, salt, barley malt extract, natural flavors, spices (cinnamon, ginger, nutmeg, black pepper, clove), mixed tocopherols. Contains barley (gluten). No almonds in the ingredients, BUT the label warns it is made in a facility that also processes almond, plus soy, sesame, wheat, Brazil nut, cashew, coconut, hazelnut, pecan and walnut (almond cross-contact risk). Parve. Saved 2026-12-12, from label photo.
+
+## Trader Joe's Mini Dark Chocolate Mint Stars
+10 oz (284 g) box, about 10 servings. Serving 13 cookies (28 g): 130 kcal, 2 P / 19 C / 6 F (3.5 g sat, 0 trans), 2 g fiber, 11 g sugar (10 g added), 0 mg cholesterol, 60 mg sodium. Vitamin D 0.1 mcg, calcium 10 mg, iron 2.2 mg, potassium 100 mg.
+Per cookie (~2.15 g): ~10 kcal, 0.15 P / 1.5 C / 0.46 F. Per 10 g: 46 kcal, 0.71 P / 6.8 C / 2.1 F, 0.71 g fiber.
+Ingredients: semisweet chocolate (sugar, chocolate liquor processed with alkali, cocoa butter, milkfat, soy lecithin, natural vanilla extract), enriched flour, sugar, white nonpareils (sugar, corn starch, carnauba wax), palm oil, invert sugar, cocoa powder processed with alkali, natural flavors, sodium bicarbonate, salt. Contains milk, soy, wheat; may contain traces of egg, coconut. No almond warning. Seasonal. Saved 2026-12-12, from label photo.
