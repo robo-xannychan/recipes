@@ -375,3 +375,8 @@ Ingredients: rolled oats, cane sugar, dried Honeycrisp apples, brown rice syrup,
 10 oz (284 g) box, about 10 servings. Serving 13 cookies (28 g): 130 kcal, 2 P / 19 C / 6 F (3.5 g sat, 0 trans), 2 g fiber, 11 g sugar (10 g added), 0 mg cholesterol, 60 mg sodium. Vitamin D 0.1 mcg, calcium 10 mg, iron 2.2 mg, potassium 100 mg.
 Per cookie (~2.15 g): ~10 kcal, 0.15 P / 1.5 C / 0.46 F. Per 10 g: 46 kcal, 0.71 P / 6.8 C / 2.1 F, 0.71 g fiber.
 Ingredients: semisweet chocolate (sugar, chocolate liquor processed with alkali, cocoa butter, milkfat, soy lecithin, natural vanilla extract), enriched flour, sugar, white nonpareils (sugar, corn starch, carnauba wax), palm oil, invert sugar, cocoa powder processed with alkali, natural flavors, sodium bicarbonate, salt. Contains milk, soy, wheat; may contain traces of egg, coconut. No almond warning. Seasonal. Saved 2026-12-12, from label photo.
+
+## Trader Joe's Farm Raised Raw Shrimp, Peeled & Deveined, Tail-On (frozen, 21–30 per lb)
+1 lb bag, 4 servings. Serving 4 oz (113 g, raw, about 6 shrimp): 80 kcal, 19 P / 0 C / 0.5 F (0 sat), 0 g fiber, 0 g sugar, 175 mg cholesterol, 220 mg sodium. Calcium 40 mg, iron 1.3 mg, potassium 240 mg.
+Per 100 g raw: 71 kcal, 16.8 P / 0 C / 0.4 F, 195 mg sodium. Per shrimp (~19 g): ~13 kcal, 3.2 P.
+Ingredients: raw shrimp, salt. Contains shrimp. Product of Ecuador. Weigh raw/thawed; cooking butter or oil not included. Saved 2026-12-12, from label photo.
