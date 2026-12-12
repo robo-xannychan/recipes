@@ -358,3 +358,9 @@ Ingredients: maltitol, xylitol, water, pectin; less than 2% of natural flavors, 
 2 packages per box; 1 package (227 g, cooked) per serving: 170 kcal, 5 P / 33 C / 2.5 F (0.5 g sat, 0 trans), 4 g fiber, 8 g sugar (all added), 0 mg cholesterol, 45 mg sodium. Calcium 30 mg, iron 1.5 mg, potassium 150 mg.
 Whole box (2 packages): 350 kcal, 10 P / 66 C / 5 F, 7 g fiber, 16 g sugar (15 g added), 90 mg sodium.
 Comes already cooked with water, so just heat it. Ingredients: water, steel cut oats, brown sugar, maple syrup, salt. May contain wheat. Product of Canada. Saved 2026-12-12, from label photo; trying it as an alternative to Better Oats.
+
+## Trader Joe's Taiwanese Green Onion Pancakes (frozen, SKU 65545)
+5 pancakes per bag (1 lb 5 oz / ~600 g); vegan. Serving 1 pancake (120 g, frozen): 330 kcal, 9 P / 51 C / 9 F (6 g sat, 0 trans), 5 g fiber, 3 g sugar (0 g added), 0 mg cholesterol, 460 mg sodium. Calcium 20 mg, iron 0.5 mg, potassium 70 mg.
+Per 10 g: 27.5 kcal, 0.75 P / 4.25 C / 0.75 F, 0.42 g fiber.
+Pan-fry from frozen in 1 tsp oil over medium heat until golden on both sides (that oil adds ~40 kcal / 4.5 F); not for microwave.
+Ingredients: unbleached wheat flour, water, green onions, coconut oil, salt, cornstarch, baking powder (sodium acid pyrophosphate, sodium bicarbonate, monocalcium phosphate). Contains wheat, coconut. Product of Taiwan. Saved 2026-12-12, from label photo.
