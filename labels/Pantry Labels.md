@@ -325,11 +325,6 @@ Serving 1 fillet (138 g), about 10 servings per bag: 210 kcal, 22 P / 12 C / 9 F
 Per 100 g: 152 kcal, 15.9 P / 8.7 C / 6.5 F, 0.7 g fiber, 543 mg sodium.
 Ingredients (partly cut off in photo): boneless skinless chicken breast with rib meat, water, seasoning (sugar, paprika and celery seed extractive, canola oil, soybean ...), breaded with wheat flour, milk, dried egg whites, baking ...; breading set in vegetable oil. Contains milk, egg, wheat. No hormones (federal regulations). Mikey eats these often at lunch (fillets weigh about 140-160 g each). Saved 2026-12-09, from package photo (Mikey).
 
-## Jack Link's Beef Steak (Slow Cooked & Seasoned, Made with 100% Beef)
-Serving 1 package (28 g): 70 kcal, 9 P / 4 C / 1.5 F (0 g sat, 0 trans), 0 g fiber, 4 g sugar (4 g added), 25 mg cholesterol, 520 mg sodium, 0 vitamin D (0% DV), calcium 2% DV, iron 4% DV, potassium 4% DV.
-Per 100 g: 250 kcal, 32.1 P / 14.3 C / 5.4 F, 0 g fiber.
-Ingredients: beef, brown sugar, fructose, water, salt. Contains 2% or less of: flavors, teriyaki sauce powder (soy sauce [soybeans, salt, wheat], sake), apple cider vinegar, garlic, mustard, ginger, black and white pepper, modified food starch, maltodextrin, sucrose, fructose, orange juice solids, corn syrup solids, hydrolyzed soy protein, pineapple juice solids, maltodextrin, sodium erythorbate, sherry wine solids, sodium nitrite. Contains soy, wheat. Saved 2026-12-10.
-
 ## Trader Joe's Dijon Mustard with White Wine (13 oz / 369 g jar)
 Serving 1 tsp (5 g), about 74 per jar: 10 kcal, 0 P / 0 C / 0.5 F, 105 mg sodium. 1 tbsp (20 g by her scale): 40 kcal, 2 F, 420 mg sodium.
 Ingredients: water, mustard seeds, distilled vinegar, white wine (contains sulfites), salt, citric acid. Product of France. Saved 2026-12-09, from label photo.
@@ -341,6 +336,15 @@ Ingredients: pasteurized cream, salt. Contains milk. 95% grass-fed. Saved 2026-1
 ## Vinacafé 3-in-1 Instant Coffee Mix (20 g packet)
 Per packet (20 g): 90 kcal, 1 P / 14 C (13 g sugar) / 2 F (2 g sat), 1 g fiber, 20 mg sodium.
 Ingredients: sugar, non-dairy creamer, instant coffee (14%). Contains milk. Packet has no nutrition panel; values from USDA branded foods (FDC 2119892). Saved 2026-12-10.
+
+## Kirkland Signature Organic Applesauce Pouch, Apple (90 g pouch, Costco)
+Per pouch (90 g): 50 kcal, 0 P / 13 C (10 g sugar, no added sugar) / 0 F, 1 g fiber, 0 mg sodium.
+Ingredients: organic apples, organic lemon juice concentrate. Always stocked at her workplace. Source: label photo. Saved 2026-12-11.
+
+## Jack Link's Beef Steak (Slow Cooked & Seasoned, Made with 100% Beef)
+Serving 1 package (28 g): 70 kcal, 9 P / 4 C / 1.5 F (0 g sat, 0 trans), 0 g fiber, 4 g sugar (4 g added), 25 mg cholesterol, 520 mg sodium, 0 vitamin D (0% DV), calcium 2% DV, iron 4% DV, potassium 4% DV.
+Per 100 g: 250 kcal, 32.1 P / 14.3 C / 5.4 F, 0 g fiber.
+Ingredients: beef, brown sugar, fructose, water, salt. Contains 2% or less of: flavors, teriyaki sauce powder (soy sauce [soybeans, salt, wheat], sake), apple cider vinegar, garlic, mustard, ginger, black and white pepper, modified food starch, maltodextrin, sucrose, fructose, orange juice solids, corn syrup solids, hydrolyzed soy protein, pineapple juice solids, maltodextrin, sodium erythorbate, sherry wine solids, sodium nitrite. Contains soy, wheat. Saved 2026-12-10.
 
 ## Creapure Creatine Monohydrate Gummies (brand not shown; blue hexagon gummies, black tub)
 Serving 4 gummies, 30 servings per container: 50 kcal, 9 g total carbohydrate (3% DV), 60 mg sodium (3% DV), 5 g Creapure creatine monohydrate. No protein or fat listed.
