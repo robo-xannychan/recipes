@@ -42,6 +42,10 @@ Same as above except **155 g cabbage total** (instead of 56 g). Base taco season
 | Cabbage (replaces 56 g row) | 155 g | 39 | 2.0 | 9.0 | 0.2 | 3.9 |
 | **New total** | | **~1,255** | **~132** | **~67** | **~44.6** | **~10.7** |
 
-**Cooked yield:** _not weighed yet_. Per 100 g cooked = batch total ÷ cooked weight × 100.
+**Cooked yield:** 992 g
+
+**Per 100 g cooked:** 127 kcal · 13.3 g protein · 6.7 g carbs · 4.5 g fat · 1.1 g fiber
+
+Served with a whole roasted sweet potato: 500 g raw → 355 g roasted (USDA raw sweet potato: 430 kcal, 8.0 P, 100.6 C, 0.3 F, 15.0 fiber whole). Per 100 g roasted: 121 kcal · 2.3 g protein · 28.3 g carbs · 0.1 g fat · 4.2 g fiber. Patti had 138 g (167 kcal, 3.1 P, 39.1 C, 5.8 fiber); remaining 217 g ≈ 263 kcal.
 
 Half batch (if split evenly): ~628 kcal, 66 g protein, 33 g carbs, 22 g fat, 5 g fiber.
