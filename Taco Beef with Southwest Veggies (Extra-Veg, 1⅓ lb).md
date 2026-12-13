@@ -30,3 +30,18 @@ Quick portions:
 - 200 g: 266 kcal, 28P / 13C / 10F
 
 Notes: high sodium (taco seasoning + Traeger rub). Garlic powder and Traeger amounts are estimates.
+
+---
+
+## Dec 12, 2026 — Extra Cabbage Variation (155 g cabbage)
+
+Same as above except **155 g cabbage total** (instead of 56 g). Base taco seasoning as listed; Mikey did the rest of the seasoning by feel, likely close to the original (garlic powder, Traeger rub, chili flakes, MSG), so those amounts are still estimates.
+
+| Change | Amount | kcal | P | C | F | Fiber |
+|---|---|---|---|---|---|---|
+| Cabbage (replaces 56 g row) | 155 g | 39 | 2.0 | 9.0 | 0.2 | 3.9 |
+| **New total** | | **~1,255** | **~132** | **~67** | **~44.6** | **~10.7** |
+
+**Cooked yield:** _not weighed yet_. Per 100 g cooked = batch total ÷ cooked weight × 100.
+
+Half batch (if split evenly): ~628 kcal, 66 g protein, 33 g carbs, 22 g fat, 5 g fiber.
