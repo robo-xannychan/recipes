@@ -79,6 +79,11 @@ Serving 2 tbsp (30 ml): 110 kcal, 0 P / 26 C / 0 F, 26 g sugar (all added), 0 so
 Per 15 ml (1 tbsp): 55 kcal, 13 C. Per 10 ml: 37 kcal, 8.7 C.
 Source: bottle label photo. Updated 2026-11-17.
 
+## Maple Grove Farms Sugar Free Low Calorie Syrup, Original Flavor (natural & artificial maple flavor, a division of B&G Foods)
+About 24 servings per container. Serving 2 tbsp (30 mL): 10 kcal, 0 g total fat, 50 mg sodium (2% DV), 3 g total carbohydrate (1% DV), of which 2 g sugar alcohol, 0 g protein. Not a significant source of sat. fat, trans fat, cholesterol, fiber, total sugars, added sugars, vitamin D, calcium, iron, potassium.
+Per 1 tbsp (15 mL): 5 kcal, 1.5 g carbs.
+Ingredients: water, sorbitol, cellulose gum, natural and artificial flavors, caramel color, salt, sodium benzoate and potassium sorbate (to preserve freshness), sucralose, phosphoric acid, acesulfame potassium, aspartame, citric acid. Phenylketonurics: contains phenylalanine. Gluten free. Refrigeration not required. Do not microwave in bottle. Saved 2026-12-14, from label photo (Mikey).
+
 ## Taco seasoning (General Mills)
 Serving 2 tsp (5 g); about 35 servings per container: 15 kcal, 0 P / 3 C / 0 F, 0 fiber, 0 sugar, 280 mg sodium.
 Per 10 g: 30 kcal, 0 P / 6 C / 0 F.
