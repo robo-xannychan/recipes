@@ -61,9 +61,9 @@ The amounts and method Patricia actually used tonight. The working recipe above 
 | Potatoes O'Brien (frozen weight) | 225 g | 161 | 2.7 | 37.5 | 0 | 2.7 |
 | Chicken broth | 400 ml | 24 | 2.6 | 1.8 | 0.8 | 0 |
 | Water, to cover | 100 ml | 0 | 0 | 0 | 0 | 0 |
-| S&B Golden Curry, medium hot (label photo) | 4 blocks (72 g) | 360 | 4.0 | 40.0 | 18.0 | 4.0 |
+| S&B Golden Curry, medium hot (label photo) | 4 blocks, weighed 75 g | 375 | 4.2 | 41.7 | 18.8 | 4.2 |
 | Salt & pepper | to taste, not counted | 0 | 0 | 0 | 0 | 0 |
-| **Batch total** | | **~1,779** | **~148.1** | **~137.4** | **~67.7** | **~21.7** |
+| **Batch total** | | **~1,794** | **~148.3** | **~139.1** | **~68.5** | **~21.9** |
 
 ### Method
 1. Sauté 295 g fine-chopped onion with 3 g ginger in ½ tsp oil until lightly browned. Add the beef, 1 tsp curry powder, salt and pepper, and brown. Remove from the pan.
@@ -73,18 +73,19 @@ The amounts and method Patricia actually used tonight. The working recipe above 
 5. Weigh the finished pot for per-100 g values.
 
 ### Per serving (⅓ batch, no rice)
-**~593 kcal · 49.4 g protein · 45.8 g carbs · 22.6 g fat · 7.2 g fiber**
+**~598 kcal · 49.4 g protein · 46.4 g carbs · 22.8 g fat · 7.3 g fiber**
 
 **Cooked yield:** 1,660 g
 
-**Per 100 g cooked:** 107 kcal · 8.9 g protein · 8.3 g carbs · 4.1 g fat · 1.3 g fiber
+**Per 100 g cooked:** 108 kcal · 8.9 g protein · 8.4 g carbs · 4.1 g fat · 1.3 g fiber
 
 Quick portions:
-- 150 g: 161 kcal, 13.4 P / 12.4 C / 6.1 F
-- 200 g: 214 kcal, 17.8 P / 16.6 C / 8.2 F
-- 250 g: 268 kcal, 22.3 P / 20.7 C / 10.2 F
-- ⅓ of the cooked pot (553 g): ~593 kcal, 49.4 P / 45.8 C / 22.6 F
+- 150 g: 162 kcal, 13.4 P / 12.6 C / 6.2 F
+- 200 g: 216 kcal, 17.9 P / 16.8 C / 8.2 F
+- 250 g: 270 kcal, 22.3 P / 20.9 C / 10.3 F
+- ⅓ of the cooked pot (553 g): ~598 kcal, 49.4 P / 46.4 C / 22.8 F
 
 Notes:
 - Roux from tonight's label photo: S&B Golden Curry medium hot, 3.2 oz (92 g) box, 5 servings. One serving is 1/5 pack (18 g, one block): 90 kcal, 1 g protein, 10 g carbs, 4.5 g fat (3 g sat), 1 g fiber, 2 g sugar, 800 mg sodium. Ingredients list no almond and the label shows no almond advisory.
 - Baby carrots: USDA Foundation, raw. Curry powder: USDA, 2 g per tsp. Chicken broth: USDA ready-to-serve, 6 kcal per 100 g. Onion, mushrooms, ginger, garlic and oil scaled from the working recipe's USDA values. O'Brien counted by frozen weight.
+- Tonight's four blocks weighed 75 g, a little over the label's 18 g per block (72 g for four). Macros are scaled from the label to 75 g.
