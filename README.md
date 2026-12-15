@@ -12,6 +12,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Garlic Green Beans with Taco Beef](Garlic%20Green%20Beans%20with%20Taco%20Beef.md)
 - [Glazed Meatloaf Patties](Glazed%20Meatloaf%20Patties.md)
 - [High-Protein Chicken Fried Rice](High-Protein%20Chicken%20Fried%20Rice.md)
+- [Japanese Ground Beef Curry with Mushrooms (S&B Keema-Style)](Japanese%20Ground%20Beef%20Curry%20with%20Mushrooms%20%28S%26B%20Keema-Style%29.md)
 - [Miso Maple Butter](Miso%20Maple%20Butter.md)
 - [Seasoned Roast Potatoes (Microwave + Air Fryer)](Seasoned%20Roast%20Potatoes%20%28Microwave%20%2B%20Air%20Fryer%29.md)
 - [Steam-Baked Oyster Sauce Chicken and Scallion Rice](Steam-Baked%20Oyster%20Sauce%20Chicken%20and%20Scallion%20Rice.md)
