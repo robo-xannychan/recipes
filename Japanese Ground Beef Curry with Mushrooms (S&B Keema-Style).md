@@ -75,7 +75,15 @@ The amounts and method Patricia actually used tonight. The working recipe above 
 ### Per serving (⅓ batch, no rice)
 **~593 kcal · 49.4 g protein · 45.8 g carbs · 22.6 g fat · 7.2 g fiber**
 
-**Cooked yield:** _not weighed yet_. Once weighed, per 100 g cooked = batch total ÷ cooked weight × 100.
+**Cooked yield:** 1,660 g
+
+**Per 100 g cooked:** 107 kcal · 8.9 g protein · 8.3 g carbs · 4.1 g fat · 1.3 g fiber
+
+Quick portions:
+- 150 g: 161 kcal, 13.4 P / 12.4 C / 6.1 F
+- 200 g: 214 kcal, 17.8 P / 16.6 C / 8.2 F
+- 250 g: 268 kcal, 22.3 P / 20.7 C / 10.2 F
+- ⅓ of the cooked pot (553 g): ~593 kcal, 49.4 P / 45.8 C / 22.6 F
 
 Notes:
 - Roux from tonight's label photo: S&B Golden Curry medium hot, 3.2 oz (92 g) box, 5 servings. One serving is 1/5 pack (18 g, one block): 90 kcal, 1 g protein, 10 g carbs, 4.5 g fat (3 g sat), 1 g fiber, 2 g sugar, 800 mg sodium. Ingredients list no almond and the label shows no almond advisory.
