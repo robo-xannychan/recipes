@@ -385,3 +385,8 @@ Ingredients: semisweet chocolate (sugar, chocolate liquor processed with alkali,
 1 lb bag, 4 servings. Serving 4 oz (113 g, raw, about 6 shrimp): 80 kcal, 19 P / 0 C / 0.5 F (0 sat), 0 g fiber, 0 g sugar, 175 mg cholesterol, 220 mg sodium. Calcium 40 mg, iron 1.3 mg, potassium 240 mg.
 Per 100 g raw: 71 kcal, 16.8 P / 0 C / 0.4 F, 195 mg sodium. Per shrimp (~19 g): ~13 kcal, 3.2 P.
 Ingredients: raw shrimp, salt. Contains shrimp. Product of Ecuador. Weigh raw/thawed; cooking butter or oil not included. Saved 2026-12-12, from label photo.
+
+## Trader Joe's Dried Mango (sweetened)
+About 5 servings per container. Serving 3 pieces (35 g): 120 kcal, <1 P / 29 C / 0 F (0 g sat, 0 trans), 1 g fiber, 21 g sugar (9 g added), 0 mg cholesterol, 25 mg sodium. Vitamin D 0 mcg, calcium 70 mg, iron 0.2 mg, potassium 70 mg.
+Per 10 g: 34.3 kcal, <0.3 P / 8.3 C / 0 F, 0.29 g fiber.
+Ingredients: mango, sugar, glycerin, mango juice, sulfur dioxide (added for freshness). Distributed and sold exclusively by Trader Joe's, Monrovia, CA 91016. Product of Thailand. Store in a cool dry place. Saved 2026-12-15, from package photo (Mikey).
