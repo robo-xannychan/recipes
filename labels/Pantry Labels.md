@@ -79,11 +79,6 @@ Serving 2 tbsp (30 ml): 110 kcal, 0 P / 26 C / 0 F, 26 g sugar (all added), 0 so
 Per 15 ml (1 tbsp): 55 kcal, 13 C. Per 10 ml: 37 kcal, 8.7 C.
 Source: bottle label photo. Updated 2026-11-17.
 
-## Maple Grove Farms Sugar Free Low Calorie Syrup, Original Flavor (natural & artificial maple flavor, a division of B&G Foods)
-About 24 servings per container. Serving 2 tbsp (30 mL): 10 kcal, 0 g total fat, 50 mg sodium (2% DV), 3 g total carbohydrate (1% DV), of which 2 g sugar alcohol, 0 g protein. Not a significant source of sat. fat, trans fat, cholesterol, fiber, total sugars, added sugars, vitamin D, calcium, iron, potassium.
-Per 1 tbsp (15 mL): 5 kcal, 1.5 g carbs.
-Ingredients: water, sorbitol, cellulose gum, natural and artificial flavors, caramel color, salt, sodium benzoate and potassium sorbate (to preserve freshness), sucralose, phosphoric acid, acesulfame potassium, aspartame, citric acid. Phenylketonurics: contains phenylalanine. Gluten free. Refrigeration not required. Do not microwave in bottle. Saved 2026-12-14, from label photo (Mikey).
-
 ## Taco seasoning (General Mills)
 Serving 2 tsp (5 g); about 35 servings per container: 15 kcal, 0 P / 3 C / 0 F, 0 fiber, 0 sugar, 280 mg sodium.
 Per 10 g: 30 kcal, 0 P / 6 C / 0 F.
@@ -385,6 +380,16 @@ Ingredients: semisweet chocolate (sugar, chocolate liquor processed with alkali,
 1 lb bag, 4 servings. Serving 4 oz (113 g, raw, about 6 shrimp): 80 kcal, 19 P / 0 C / 0.5 F (0 sat), 0 g fiber, 0 g sugar, 175 mg cholesterol, 220 mg sodium. Calcium 40 mg, iron 1.3 mg, potassium 240 mg.
 Per 100 g raw: 71 kcal, 16.8 P / 0 C / 0.4 F, 195 mg sodium. Per shrimp (~19 g): ~13 kcal, 3.2 P.
 Ingredients: raw shrimp, salt. Contains shrimp. Product of Ecuador. Weigh raw/thawed; cooking butter or oil not included. Saved 2026-12-12, from label photo.
+
+## Barilla Protein+ Spaghetti (dry)
+About 7 servings per container. Serving 2 oz (56 g) dry: 190 kcal, 10 P / 38 C / 1 g F (0 g sat, 0 trans), 5 g fiber (3 g soluble, 2 g insoluble), 2 g sugar (0 added), 0 mg cholesterol, 0 mg sodium. Iron 2 mg (10% DV), calcium 16 mg, potassium 261 mg.
+Per 100 g dry: 340 kcal, 17 P / 68 C / 2 g F (0.5 g sat), 10 g fiber (6 g soluble, 4 g insoluble), 3 g sugar, 0 mg sodium. Iron 3 mg, calcium 28 mg, potassium 467 mg. Per 10 g dry: 34 kcal, 1.7 P / 6.8 C / 0.2 F, 1.0 g fiber.
+Ingredients: semolina (wheat), durum wheat flour, lentil flour, pea protein, chickpea flour. Vitamins/minerals: vitamin B3 (niacin), iron (ferrous sulfate), vitamin B1 (thiamine mononitrate), vitamin B2 (riboflavin), folic acid. Contains wheat. Made in the U.S.A. Saved 2026-12-18, from box photo.
+
+## Maple Grove Farms Sugar Free Low Calorie Syrup, Original Flavor (natural & artificial maple flavor, a division of B&G Foods)
+About 24 servings per container. Serving 2 tbsp (30 mL): 10 kcal, 0 g total fat, 50 mg sodium (2% DV), 3 g total carbohydrate (1% DV), of which 2 g sugar alcohol, 0 g protein. Not a significant source of sat. fat, trans fat, cholesterol, fiber, total sugars, added sugars, vitamin D, calcium, iron, potassium.
+Per 1 tbsp (15 mL): 5 kcal, 1.5 g carbs.
+Ingredients: water, sorbitol, cellulose gum, natural and artificial flavors, caramel color, salt, sodium benzoate and potassium sorbate (to preserve freshness), sucralose, phosphoric acid, acesulfame potassium, aspartame, citric acid. Phenylketonurics: contains phenylalanine. Gluten free. Refrigeration not required. Do not microwave in bottle. Saved 2026-12-14, from label photo (Mikey).
 
 ## Trader Joe's Dried Mango (sweetened)
 About 5 servings per container. Serving 3 pieces (35 g): 120 kcal, <1 P / 29 C / 0 F (0 g sat, 0 trans), 1 g fiber, 21 g sugar (9 g added), 0 mg cholesterol, 25 mg sodium. Vitamin D 0 mcg, calcium 70 mg, iron 0.2 mg, potassium 70 mg.
