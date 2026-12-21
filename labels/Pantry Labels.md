@@ -395,3 +395,8 @@ Ingredients: water, sorbitol, cellulose gum, natural and artificial flavors, car
 About 5 servings per container. Serving 3 pieces (35 g): 120 kcal, <1 P / 29 C / 0 F (0 g sat, 0 trans), 1 g fiber, 21 g sugar (9 g added), 0 mg cholesterol, 25 mg sodium. Vitamin D 0 mcg, calcium 70 mg, iron 0.2 mg, potassium 70 mg.
 Per 10 g: 34.3 kcal, <0.3 P / 8.3 C / 0 F, 0.29 g fiber.
 Ingredients: mango, sugar, glycerin, mango juice, sulfur dioxide (added for freshness). Distributed and sold exclusively by Trader Joe's, Monrovia, CA 91016. Product of Thailand. Store in a cool dry place. Saved 2026-12-15, from package photo (Mikey).
+
+## Artesano Bakery Bread, Golden Wheat (Bimbo Bakeries USA, sliced loaf)
+20 oz (567 g) loaf, 15 servings per container. Serving 1 slice (38 g): 100 kcal, 4 P / 18 C / 1.5 F (0 g sat, 0 g trans, 0.5 g poly, 0 g mono), 2 g fiber, 3 g sugar (2 g added), 0 mg cholesterol, 160 mg sodium. Vitamin D 0 mcg, calcium 8 mg, iron 1 mg, potassium 45 mg, thiamin 0.13 mg, riboflavin 0.09 mg, niacin 1.4 mg, folate 60 mcg DFE (25 mcg folic acid).
+Per 10 g: 26.3 kcal, 1.05 P / 4.74 C / 0.39 F, 0.53 g fiber.
+Ingredients: enriched wheat flour (flour, malted barley flour, reduced iron, niacin, thiamin mononitrate, riboflavin, folic acid), water, whole wheat flour, sugar, wheat gluten, yeast, vegetable oil (soybean), wheat bran, salt, contains 0.5% or less of each of the following: honey, cultured wheat flour, soy lecithin, natural flavor, citric acid, enzymes. Contains wheat, soy. Made in a bakery that may also use milk, hazelnuts (filberts), sesame. No high fructose corn syrup; made with a touch of honey. Saved 2026-12-21, from label photo (Mikey).
