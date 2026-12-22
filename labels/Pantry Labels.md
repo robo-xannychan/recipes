@@ -19,7 +19,7 @@ Restaurant orders (Chipotle, McDonald's) are in Food/Eating Out.
 >
 > **Condiments & Sauces** (9): #365 Whole Foods Market Organic Dark Maple Syrup (Grade A, dark color robust taste, 32 fl oz) · #Maple Grove Farms Sugar Free Low Calorie Syrup, Original Flavor (natural & artificial maple flavor, a division of B&G Foods) · #Ha's Apple Farm Peach Jam (Tehachapi farmers market, 11 oz / 312 g jar) · #Local Hive So Cal Honey (raw & unfiltered) · #Taco seasoning (General Mills) · #Traeger Rub, Brown Sugar, Paprika & Garlic (7 oz / 198 g shaker) · #Marukome White Miso (tub) · #Heinz Turkey Gravy (jar) · #Trader Joe's Dijon Mustard with White Wine (13 oz / 369 g jar)
 >
-> **Drinks** (7): #Momo Pre-Workout, White Peach · #Momo Pre-Workout, Yuzu Sour · #Ghost Energy, Peach (16 fl oz can) · #Vinacafé 3-in-1 Instant Coffee Mix (20 g packet) · #Coffee mate Zero Sugar Hazelnut creamer (Nestlé, 32 fl oz / 946 mL) · #Coffee mate Original powdered creamer (Nestlé) · #International Delight Half & Half creamer single (Danone)
+> **Drinks** (8): #Momo Pre-Workout, White Peach · #Momo Pre-Workout, Yuzu Sour · #Ghost Energy, Peach (16 fl oz can) · #Vinacafé 3-in-1 Instant Coffee Mix (20 g packet) · #Coffee mate Zero Sugar Hazelnut creamer (Nestlé, 32 fl oz / 946 mL) · #Coffee mate Original powdered creamer (Nestlé) · #International Delight Half & Half creamer single (Danone) · #Planet Oat Oatmilk Creamer — French Vanilla
 >
 > **Previous / Discontinued** (3): #Trader Joe's Organic Toasted Coconut Granola (discontinued Nov 21, 2026) · #Canadian bacon, previous brand (3 slices = 64 g) · #Maple syrup, previous brand (Better Living Brands / Signature Select, 100% maple)
 >
@@ -419,6 +419,13 @@ Ingredients: sugar, non-dairy creamer, instant coffee (14%). Contains milk. Pack
 
 ## International Delight Half & Half creamer single (Danone)
 1 container (9 mL): 10 kcal, 0 P / 0 C / 1 F (0.5 g sat), 0 fiber, 0 g sugar, 5 mg sodium, 20 mg calcium. Shelf-stable UHT cup; the one Los Primos Restaurante serves. Values from Danone Food Service label. Saved 2026-12-12.
+
+## Planet Oat Oatmilk Creamer — French Vanilla
+32 fl oz (1 qt / 946 mL), dairy free, UPC 0 44100 19074 2. 64 servings per container.
+- Serving 1 tbsp (15 mL, ~15 g): 25 kcal, 0P / 4C / 1F (0 g sat, 0 g trans), 0 g fiber, 4 g sugar (4 g added), 20 mg sodium, 30 mg potassium, 0 mg cholesterol.
+- Per 100 mL / ~100 g (~6.67 tbsp): ~167 kcal, 0P / 26.7C / 6.7F, 0 g fiber.
+- 40 g (~2.67 tbsp): ~67 kcal, 0P / 10.7C / 2.7F.
+- Source: bottle label photos, saved 2026-12-22. Trying it in 10 oz coffee with 40 g creamer.
 
 
 **Previous / Discontinued**
