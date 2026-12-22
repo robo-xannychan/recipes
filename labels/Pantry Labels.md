@@ -395,3 +395,8 @@ Ingredients: water, sorbitol, cellulose gum, natural and artificial flavors, car
 About 5 servings per container. Serving 3 pieces (35 g): 120 kcal, <1 P / 29 C / 0 F (0 g sat, 0 trans), 1 g fiber, 21 g sugar (9 g added), 0 mg cholesterol, 25 mg sodium. Vitamin D 0 mcg, calcium 70 mg, iron 0.2 mg, potassium 70 mg.
 Per 10 g: 34.3 kcal, <0.3 P / 8.3 C / 0 F, 0.29 g fiber.
 Ingredients: mango, sugar, glycerin, mango juice, sulfur dioxide (added for freshness). Distributed and sold exclusively by Trader Joe's, Monrovia, CA 91016. Product of Thailand. Store in a cool dry place. Saved 2026-12-15, from package photo (Mikey).
+
+## Path of Life Sweet Root Vegetables (frozen, Costco 48 oz / 3 lb / 1.36 kg — two 24 oz inner bags; Costco Item #2078418)
+About 16 servings per container. Serving 2/3 cup (87 g): 90 kcal, 1 P / 16 C / 3 F (0 g sat, 0 g trans), 2 g fiber, 3 g sugar (1 g added), 0 mg cholesterol, 190 mg sodium. Calcium 34 mg, iron 0.6 mg, potassium 238 mg.
+Per 100 g frozen: 103.4 kcal, 1.15 P / 18.39 C / 3.45 F, 2.30 g fiber, 218 mg sodium. Per 10 g frozen: 10.3 kcal, 0.11 P / 1.84 C / 0.34 F, 0.23 g fiber.
+Ingredients: sweet potatoes, butternut squash, parsnips, roasted red onion, extra virgin olive oil, seasoning blend (maltodextrin, honey solids, sea salt, spices, silicon dioxide, paprika, canola oil, natural flavor), garlic, thyme. Certified gluten-free (Beyond Celiac). Ready in 12 mins in air fryer at 375°F (already seasoned/oiled). Saved 2026-12-21, from package photos.
