@@ -15,7 +15,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Japanese Ground Beef Curry with Mushrooms (S&B Keema-Style)](Japanese%20Ground%20Beef%20Curry%20with%20Mushrooms%20%28S%26B%20Keema-Style%29.md)
 - [Miso Maple Butter](Miso%20Maple%20Butter.md)
 - [Oyakodon (Chicken Breast)](Oyakodon%20%28Chicken%20Breast%29.md)
-- [Sautéed Ginger Curry Cabbage](Sauteed%20Ginger%20Curry%20Cabbage.md)
+- [Sautéed Cabbage](Sauteed%20Cabbage.md)
 - [Seasoned Roast Potatoes (Microwave + Air Fryer)](Seasoned%20Roast%20Potatoes%20%28Microwave%20%2B%20Air%20Fryer%29.md)
 - [Steam-Baked Hot Italian Chicken Sausage & Sweet Root Veggies](Steam-Baked%20Hot%20Italian%20Chicken%20Sausage%20%26%20Sweet%20Root%20Veggies.md)
 - [Steam-Baked Oyster Sauce Chicken and Scallion Rice](Steam-Baked%20Oyster%20Sauce%20Chicken%20and%20Scallion%20Rice.md)
