@@ -6,6 +6,10 @@ Adapted from S&B Foods' ジンジャーキーマカレー (Ginger Keema Curry): 
 - **From S&B:** the order (onion browned with ginger first, then the meat, then the carrot), the roux added off the heat, ginger split between the start and the finish, and the roughly 100 ml of water per block (from the box directions).
 - **Our changes:** 93/7 beef instead of ground chicken, more carrot, less oil, and added mushrooms and frozen potatoes O'Brien. These additions are untested.
 
+## Base Reference
+- **Dec 14, 2026 cooked batch:** **1,660 g cooked**, **108 kcal · 8.9 g protein · 8.4 g carbs · 4.1 g fat · 1.3 g fiber per 100 g cooked** (batch ~1,794 kcal; rice not included).
+- If a batch isn't weighed cooked, estimate from the Dec 14 yield and label it estimated.
+
 ## Ingredients
 | Ingredient | Amount | kcal | P | C | F | Fiber |
 |---|---|---|---|---|---|---|

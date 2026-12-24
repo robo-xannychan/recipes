@@ -24,6 +24,8 @@ Made for breakfast (pre-lift leg day). Cooked weight not measured.
 | Honey | ⅛ tsp (~0.9 g) | ~3 | 0 | 0.7 | 0 | 0 | 0 |
 | **Total (batch)** | **~73 g cooked (est.)** | **~36** | **1.3** | **6.0** | **1.1** | **2.3** | **~86 mg** |
 
+**Per 100 g cooked (estimated, from ~73 g est. cooked weight at the ~81–82% base yield):** ~49 kcal · 1.8 g protein · 8.2 g carbs · 1.5 g fat · 3.2 g fiber
+
 ---
 
 ## Dec 10, 2026 — Plain Sautéed Cabbage

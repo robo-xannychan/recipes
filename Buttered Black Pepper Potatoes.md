@@ -4,6 +4,11 @@ Boiled potatoes tossed in butter and lots of black pepper. First made Dec 9, 202
 
 **Cooked yield:** ~640 g (618 g boiled potatoes + 22 g butter)
 
+## Base Reference
+- **USDA raw potato (flesh and skin):** 77 kcal · 2.0 g protein · 17.5 g carbs · 0.1 g fat · 2.1 g fiber per 100 g.
+- **Boiled yield:** **~104–109%** of raw weight, since boiling adds water (Dec 9: ~567 g raw → 618 g boiled; Dec 18: 340 g raw → 352 g boiled).
+- **Per 100 g cooked with butter:** ~93–95 kcal · ~1.8–1.9 g protein · ~15.5–16.3 g carbs · ~2.7–2.8 g fat.
+
 ## Ingredients
 | Ingredient | Amount | kcal | P | C | F | Fiber |
 |---|---|---|---|---|---|---|

@@ -9,7 +9,7 @@ A side that uses up leftover taco beef. First made Dec 8, 2026, as part of a por
 |---|---|---|---|---|---|---|
 | Green beans (raw) | 248 g | 77 | 4.5 | 17.3 | 0.5 | 6.7 |
 | Minced garlic | 5 g | 7 | 0.3 | 1.7 | 0 | 0.1 |
-| Leftover taco beef ([Extra-Veg, Dec 2 batch](Taco%20Beef%20with%20Southwest%20Veggies%20%28Extra-Veg%2C%201%E2%85%93%20lb%29.md), 133 kcal per 100 g) | 160 g cooked | 213 | 22.7 | 10.6 | 7.7 | 1.4 |
+| Leftover taco beef ([Extra-Veg, Dec 2 batch](Taco%20Beef%20with%20Southwest%20Veggies.md), 133 kcal per 100 g) | 160 g cooked | 213 | 22.7 | 10.6 | 7.7 | 1.4 |
 | Oil (one third of the 2 tsp used across the whole dinner) | ~⅔ tsp (3 g) | 27 | 0 | 0 | 3.0 | 0 |
 | **Total (whole batch)** | 413 g raw + oil | **324** | **27.5** | **29.6** | **11.2** | **8.2** |
 
