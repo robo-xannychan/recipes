@@ -1,9 +1,34 @@
+---
+type: recipe
+protein: [chicken-breast, eggs]
+method: [stovetop, simmer]
+appliance: stovetop
+---
 # Oyakodon (Chicken Breast)
 
-Serves 2. Adapted from Makiko Itoh's *Real Japanese Cooking* (Tokyo-style Oyakodon, 親子丼), subbing boneless skinless chicken breast for thigh, halving the sauce, and scaling up the protein. First made Dec 23, 2026.
+Chicken-and-egg rice bowl topping. Serves 2. Adapted from Makiko Itoh's *Real Japanese Cooking* (Tokyo-style Oyakodon, 親子丼), subbing boneless skinless chicken breast for thigh, halving the sauce, and scaling up the protein.
 
-## Ingredients (topping only, serves 2)
+## Temps & Times
+- **Appliance:** stovetop wide skillet.
+- **Sauce:** bring to a boil over **medium** heat.
+- **Onion:** simmer **2–3 min**.
+- **Chicken:** simmer gently **2–3 min** until cooked through, then lower to **medium-low**.
+- **Eggs:** swirl in, turn off heat, cover, **30 seconds** until soft-set.
 
+## Base Method
+1. Slice the chicken breast thinly on a bias (~¼–½ inch) and slice the onion lengthwise with the grain. Lightly beat the eggs and portion hot cooked rice into bowls.
+2. Bring the dashi, water, soy sauce, mirin, and sugar to a boil in a wide skillet over medium heat.
+3. Add the onion first and simmer 2–3 minutes until it starts to soften.
+4. Lay the sliced chicken breast in an even layer and simmer gently 2–3 minutes until cooked through, then lower the heat to medium-low.
+5. Swirl the beaten eggs evenly over the pan, turn off the heat, cover with a lid, and wait 30 seconds until soft-set.
+6. Divide evenly over the rice bowls and top with chopped parsley.
+
+## Running Cooked-Yield Reference
+- **Cooked topping weight:** not measured yet (Dec 23 pan was split evenly in half), so there's no per-100 g cooked value.
+- **Reference, topping batch (2 servings, before rice):** 951 kcal · 132.6P / 31.2C / 27.4F · 2.4 g fiber. ½ topping = 475 kcal · 66.3P / 15.6C / 13.7F.
+- Cooked short-grain white rice (USDA): 130 kcal per 100 g.
+
+## Reference Ingredients (topping only, serves 2)
 | Ingredient | Amount | kcal | P | C | F | Fiber | Sodium |
 |---|---|---|---|---|---|---|---|
 | Boneless skinless chicken breast (USDA raw, FDC 171077) | 486 g raw | 583 | 109.4 | 0 | 12.7 | 0 | 219 mg |
@@ -16,21 +41,7 @@ Serves 2. Adapted from Makiko Itoh's *Real Japanese Cooking* (Tokyo-style Oyakod
 | Flat-leaf parsley, chopped (USDA raw) | 30 g raw | 11 | 0.9 | 1.9 | 0.2 | 1.0 | 17 mg |
 | **Total (topping batch)** | **2 servings** | **951** | **132.6** | **31.2** | **27.4** | **2.4** | **~2,124 mg** |
 
-## Method
-1. Slice the chicken breast thinly on a bias (~¼–½ inch) and slice the onion lengthwise with the grain. Lightly beat the eggs and portion hot cooked rice into bowls.
-2. Bring the dashi, water, soy sauce, mirin, and sugar to a boil in a wide skillet over medium heat.
-3. Add the onion first and simmer 2–3 minutes until it starts to soften.
-4. Lay the sliced chicken breast in an even layer and simmer gently 2–3 minutes until cooked through, then lower the heat to medium-low.
-5. Swirl the beaten eggs evenly over the pan, turn off the heat, cover with a lid, and wait 30 seconds until soft-set.
-6. Divide evenly over the rice bowls and top with chopped parsley.
+## Flavor Variations
+- [2026-12-23 — First cook](batches/2026-12-23%20Oyakodon%20%28Chicken%20Breast%29.md)
 
-## Per serving (½ topping batch, before rice)
-**475 kcal · 66.3 g protein · 15.6 g carbs · 13.7 g fat · 1.2 g fiber · ~1,062 mg sodium**
-
-*(Cooked topping weight not measured on Dec 23, 2026; divided evenly in half.)*
-
-## Dec 23, 2026 bowls (with cooked short-grain white rice, USDA 130 kcal / 100 g)
-- **Patricia (½ topping + 250 g cooked rice):** **800 kcal · 72.2 g protein · 87.5 g carbs · 14.2 g fat · 1.9 g fiber**
-- **Mikey (½ topping + 300 g cooked rice):** **865 kcal · 73.4 g protein · 101.8 g carbs · 14.3 g fat · 2.1 g fiber**
-
-Notes: Morita mirin-type seasoning uses standard label values (~28 kcal, 4.9 g carbs per 15 ml / ~17 g). If cooked topping weight is weighed in a future batch, add per-100 g cooked values.
+Dated cook logs with full ingredient weights and macros live in `batches/`.

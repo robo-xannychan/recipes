@@ -1,10 +1,25 @@
+---
+type: recipe
+protein: ground-beef
+method: [stovetop, saute]
+appliance: stovetop
+---
 # Garlic Green Beans with Taco Beef
 
-A side that uses up leftover taco beef. First made Dec 8, 2026, as part of a pork chop and sweet potato dinner for two.
+A side that uses up leftover taco beef.
 
-**Cooked yield:** 277 g (Dec 8, 2026)
+## Temps & Times
+- **Appliance:** stovetop pan.
+- **Temps & times:** not recorded.
 
-## Ingredients
+## Base Method
+No method steps were recorded. Cook the green beans with garlic and oil, then add the leftover taco beef.
+
+## Running Cooked-Yield Reference
+- **Dec 8, 2026:** 248 g raw green beans + 5 g garlic + 160 g cooked taco beef + 3 g oil → **277 g cooked**. Per 100 g cooked: **117 kcal** · 9.9P / 10.7C / 4.0F · 3.0 g fiber.
+- Whole batch: 324 kcal · 27.5P / 29.6C / 11.2F.
+
+## Reference Ingredients & Macros
 | Ingredient | Amount | kcal | P | C | F | Fiber |
 |---|---|---|---|---|---|---|
 | Green beans (raw) | 248 g | 77 | 4.5 | 17.3 | 0.5 | 6.7 |
@@ -15,16 +30,7 @@ A side that uses up leftover taco beef. First made Dec 8, 2026, as part of a por
 
 Green beans and garlic are USDA raw values.
 
-## Per 100 g cooked
-**117 kcal · 9.9 g protein · 10.7 g carbs · 4.0 g fat · 3.0 g fiber**
+## Flavor Variations
+- [2026-12-08 — First cook](batches/2026-12-08%20Garlic%20Green%20Beans%20with%20Taco%20Beef.md)
 
-Quick portions:
-- Half the batch (138 g): 162 kcal, 13.8P / 14.8C / 5.6F, 4.1 g fiber
-- 100 g: 117 kcal, 9.9P / 10.7C / 4.0F
-
-## Dinner it was served with (Dec 8, 2026)
-Each also includes one third of the 2 tsp of oil (27 kcal, 3 g fat).
-- Top loin pork chops, 2 × 260 g raw (520 g): 921 kcal total, 109.7 P / 0 C / 52.9 F. One chop: 460 kcal, 54.9 P / 0 C / 26.5 F. USDA boneless top loin, lean and fat, raw (no label photo); estimate.
-- Sweet potato, skin on, roasted whole, 450 g raw: 414 kcal total, 7.1 P / 90.5 C / 3.2 F, 13.5 g fiber. USDA raw. For a share, use the cooked weight the same way as above.
-
-Whole dinner: about 1,660 kcal, 144 P / 120 C / 67 F, 22 g fiber.
+Dated cook logs with full ingredient weights and macros live in `batches/`.

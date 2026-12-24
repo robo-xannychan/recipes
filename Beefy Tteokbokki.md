@@ -1,7 +1,28 @@
+---
+type: recipe
+protein: ground-beef
+method: [stovetop, simmer]
+appliance: stovetop
+---
 # Beefy Tteokbokki (TJ's Tteok Bok Ki + beef and veg)
 
-Makes 2 servings (one for Patricia, one for her husband). First made Nov 24, 2026 as a push-day dinner.
+TJ's Tteok Bok Ki with 93% ground beef, cabbage, and onion. Makes 2 servings.
 
+## Temps & Times
+- **Appliance:** stovetop large skillet.
+- **Onion + cabbage:** **4–5 min**, until softened; garlic and ginger **30–60 sec**.
+- **Simmer:** until the rice cakes are chewy and the sauce thickens (time not recorded).
+
+## Base Method
+1. Brown the beef in a large skillet and break it up. 93% beef doesn't need extra oil.
+2. Add the onion and cabbage and cook until softened, 4–5 minutes. Stir in the garlic and ginger for the last 30–60 seconds, until fragrant.
+3. Add the rice cakes, the sauce packet, and 1 cup water (per package instructions). Simmer, stirring, until the rice cakes are chewy and the sauce thickens.
+
+## Running Cooked-Yield Reference
+- **Nov 24, 2026:** about **1,133 g cooked**. Per 100 g cooked: **~149 kcal** · 10.1P / 19.6C / 3.3F · ~1.5 g fiber.
+- Whole batch: 1,693 kcal · 114P / 222C / 37F. Half serving ~845 kcal; ~510 g (~45%) ≈ 760 kcal.
+
+## Reference Ingredients & Macros
 | Ingredient | Amount | kcal | P | C | F | Fiber |
 |---|---|---|---|---|---|---|
 | [[Food/Pantry Labels#Trader Joe's Tteok Bok Ki (frozen)\|Trader Joe's Tteok Bok Ki]] (rice cakes + sauce packet) | 1 bag (16 oz / 454 g) | 908 | 16 | 198 | 5 | 9.7 |
@@ -13,22 +34,10 @@ Makes 2 servings (one for Patricia, one for her husband). First made Nov 24, 202
 | Water (per package instructions) | 1 cup | 0 | 0 | 0 | 0 | 0 |
 | **Total** | | **1,693** | **114** | **222** | **37** | **16.6** |
 
-## Per serving (½ of batch)
-**~845 kcal · 57 g protein · 111 g carbs · 19 g fat · ~8 g fiber**
-
-## Method
-1. Brown the beef in a large skillet and break it up. 93% beef doesn't need extra oil.
-2. Add the onion and cabbage and cook until softened, 4–5 minutes. Stir in the garlic and ginger for the last 30–60 seconds, until fragrant.
-3. Add the rice cakes, the sauce packet, and 1 cup water (per package instructions). Simmer, stirring, until the rice cakes are chewy and the sauce thickens.
-
-## Cooked yield
-About 1,133 g cooked (Nov 24, 2026). Per 100 g cooked: ~149 kcal, 10.1P / 19.6C / 3.3F, ~1.5 g fiber.
-
-## Portioning for Patricia's macros
-- At the 1,133 g yield, about 510 g is ~760 kcal, 51P/100C/17F.
-- Weigh the whole cooked pan (subtract the pan's weight), then weigh her bowl. Her share is her bowl's grams ÷ total grams × the totals above.
-- A half serving is about 845 kcal, a bit over a typical push-day dinner budget of ~750. Taking about 45% of the pan gives ~760 kcal, 51P/100C/17F.
-- Carb-heavy and low fat, so it works as a post-lift dinner. A fried egg on top adds ~70 kcal and 6 g protein.
-
 > [!note] Allergens
 > The TJ's kit contains soy and sesame and may contain wheat. No almonds.
+
+## Flavor Variations
+- [2026-11-24 — First cook](batches/2026-11-24%20Beefy%20Tteokbokki.md)
+
+Dated cook logs with full ingredient weights and macros live in `batches/`.

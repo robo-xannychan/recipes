@@ -1,8 +1,30 @@
+---
+type: recipe
+protein: ground-beef
+method: [sear, bake]
+appliance: [stovetop, oven]
+---
 # Glazed Meatloaf Patties
 
-Makes 4 patties (215 g raw each), serves 2–3. First made Dec 9, 2026.
+Meatloaf patties with a ketchup-brown sugar glaze. Makes 4 patties (215 g raw each), serves 2–3.
 
-## Ingredients
+## Temps & Times
+- **Oven:** preheat **350°F**.
+- **Sear:** stovetop, medium-high, flipping once (time not recorded).
+- **Bake:** **30 min**, until cooked through. Rest **5 min**.
+
+## Base Method
+1. Preheat the oven to 350°F.
+2. Mix everything in the meatloaf mix together and form 4 patties, 215 g each.
+3. Sear on medium-high, flipping once. While they sear, stir the glaze together.
+4. Move the seared patties to a baking tray and top each with glaze.
+5. Bake 30 min until cooked through. Rest 5 min.
+
+## Running Cooked-Yield Reference
+- **Cooked weight:** not recorded, so no per-100 g cooked value. Raw patties were 4 × 215 g (860 g).
+- **Whole batch:** 1,685 kcal · 138.7P / 114.6C / 70.0F. **Per patty (¼ batch, with glaze):** 421 kcal · 34.7P / 28.7C / 17.5F.
+
+## Reference Ingredients & Macros
 ### Meatloaf mix
 | Ingredient | Amount | kcal | P | C | F | Fiber |
 |---|---|---|---|---|---|---|
@@ -29,14 +51,7 @@ Makes 4 patties (215 g raw each), serves 2–3. First made Dec 9, 2026.
 
 **Whole batch:** 1,685 kcal · 138.7 P / 114.6 C / 70.0 F · 4.1 g fiber · ~2,100 mg sodium before added salt.
 
-## Method
-1. Preheat the oven to 350°F.
-2. Mix everything in the meatloaf mix together and form 4 patties, 215 g each.
-3. Sear on medium-high, flipping once. While they sear, stir the glaze together.
-4. Move the seared patties to a baking tray and top each with glaze.
-5. Bake 30 min until cooked through. Rest 5 min.
+## Flavor Variations
+- [2026-12-09 — First cook](batches/2026-12-09%20Glazed%20Meatloaf%20Patties.md)
 
-## Per patty (¼ batch, with glaze)
-**421 kcal · 34.7 g protein · 28.7 g carbs · 17.5 g fat · 1.0 g fiber · ~530 mg sodium before added salt**
-
-Notes: Dijon is from the label photo; everything else is USDA or pantry-label estimates. Some beef fat renders out during the sear, so fat and calories are slightly high. The listed ingredients add up to about 830 g raw, but the patties came out at 4 × 215 g (860 g), so the beef pack may have been a little over 1⅓ lb.
+Dated cook logs with full ingredient weights and macros live in `batches/`.

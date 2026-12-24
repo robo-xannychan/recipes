@@ -1,7 +1,27 @@
+---
+type: recipe
+protein: chicken-breast
+method: [stovetop, saute]
+appliance: stovetop
+---
 # High-Protein Chicken Fried Rice (Low-Fat)
 
-Makes 2 servings (one for Patricia, one for her husband). First made Nov 25, 2026 as a post-leg-day dinner when both were tight on fat.
+Low-fat chicken fried rice with precooked chicken breast and egg whites. Makes 2 servings.
 
+## Temps & Times
+- **Appliance:** stovetop large skillet or wok.
+- **Finish:** high heat, until heated through and lightly crisped (times not recorded).
+
+## Base Method
+1. Spray a large skillet or wok lightly (no cooking oil needed for the low-fat version). Sauté the onion and cabbage until softened, adding garlic and ginger near the end.
+2. Push veggies aside, pour in the egg whites, and scramble until set.
+3. Add the precooked chicken breast, cooked white rice, and soy sauce (plus rice vinegar/sriracha to taste). Toss over high heat until heated through and lightly crisped.
+
+## Running Cooked-Yield Reference
+- **Nov 25, 2026:** **1,195 g cooked**. Per 100 g cooked: **~129 kcal** · 13.8P / 14.2C / 1.4F · ~0.8 g fiber.
+- Whole batch: 1,546 kcal · 165.4P / 170.2C / 17.0F. Half pan (~598 g) ~773 kcal.
+
+## Reference Ingredients & Macros
 | Ingredient | Amount | kcal | P | C | F | Fiber |
 |---|---|---|---|---|---|---|
 | Precooked chicken breast | 415 g | 685 | 129.0 | 0 | 15.0 | 0 |
@@ -14,23 +34,10 @@ Makes 2 servings (one for Patricia, one for her husband). First made Nov 25, 202
 | Soy sauce (estimated) | ~2 tbsp | 20 | 2.0 | 2.0 | 0 | 0 |
 | **Total** | | **1,546** | **165.4** | **170.2** | **17.0** | **9.5** |
 
-## Cooked yield
-1,195 g cooked (Nov 25, 2026). Per 100 g cooked: **~129 kcal, 13.8P / 14.2C / 1.4F, ~0.8 g fiber**.
-
-## Per serving (½ of batch, ~598 g)
-**~773 kcal · 83 g protein · 85 g carbs · 8.5 g fat · ~4.8 g fiber**
-
-## Method
-1. Spray a large skillet or wok lightly (no cooking oil needed for the low-fat version). Sauté the onion and cabbage until softened, adding garlic and ginger near the end.
-2. Push veggies aside, pour in the egg whites, and scramble until set.
-3. Add the precooked chicken breast, cooked white rice, and soy sauce (plus rice vinegar/sriracha to taste). Toss over high heat until heated through and lightly crisped.
-
-## Portioning notes
-- Weigh the total cooked pan and portion by weight: `bowl grams ÷ 1,195 × totals`.
-- ~485 g cooked (~40.6%) = **~627 kcal, 67P / 69C / 7F, ~3.9 g fiber**.
-- ~580 g cooked (~48.5%) = **~750 kcal, 80P / 83C / 8.3F, ~4.6 g fiber**.
-- ~710 g cooked (~59.4%) = **~918 kcal, 98P / 101C / 10.1F, ~5.6 g fiber**.
-- Very lean base—easy to add sesame oil, chili crisp, or a fried egg on top of an individual bowl if you have fat room.
-
 ## Next-time tweaks
 - Swap out a fraction of the rice and cook with some ketchup (omurice-style) — just soy sauce and hot sauce was bland.
+
+## Flavor Variations
+- [2026-11-25 — First cook](batches/2026-11-25%20High-Protein%20Chicken%20Fried%20Rice.md)
+
+Dated cook logs with full ingredient weights and macros live in `batches/`.
