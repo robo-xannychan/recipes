@@ -11,13 +11,13 @@ Two-stage combi-steam oven roasted potatoes (steam bare first until fork-tender,
 ## Temps & Times
 - **Appliance:** Fotile combi steam oven.
 - **Stage 1 (Steam):** **99–100°C (210–212°F)**, 100% steam, **~15 min** on a perforated tray (until fork-tender).
-- **Stage 2 (Combi / Roast):** **220°C (425°F)**, **~10–15 min** on a solid tray (50% humidity combi, or dry bake/roast for maximum crunch).
+- **Stage 2 (Combi / Roast):** **220°C (425°F)**, **~20–25 min** on a solid tray (50% humidity combi, or dry bake/roast for maximum crunch; Suchikon original is 10–15 min, Dec 25 test wanted +8–10 min).
 
 ## Base Method
 1. Scrub potatoes (skin-on), halve or cut into even chunks, and arrange on a perforated tray.
 2. **Stage 1:** Steam bare at **99–100°C (210–212°F)** for **~15 min** until fork-tender.
 3. Pull out and toss the hot potatoes in a bowl or bag with oil, salt, pepper, and herbs/seasonings (tossing after steaming roughs up the surface slightly so the edges crisp better).
-4. Spread in a single layer on a solid tray and **Stage 2** roast at **220°C (425°F)** for **~10–15 min** until golden and crisp.
+4. Spread in a single layer on a solid tray and **Stage 2** roast at **220°C (425°F)** for **~20–25 min** until golden and crisp.
 
 ## Tip: Staggering Steamed Green Veggies
 *(RecipeBot adaptation for pairing fresh broccoli florets or similar green veg without cooling the oven down between stages.)*
