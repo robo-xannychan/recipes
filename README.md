@@ -75,6 +75,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [2026-12-23 Oyakodon (Chicken Breast)](batches/2026-12-23%20Oyakodon%20%28Chicken%20Breast%29.md)
 - [2026-12-23 Pepper & Scallion Egg Scramble (Weekday No-Veg)](batches/2026-12-23%20Pepper%20%26%20Scallion%20Egg%20Scramble%20%28Weekday%20No-Veg%29.md)
 - [2026-12-23 Sauteed Cabbage (Ginger Curry)](batches/2026-12-23%20Sauteed%20Cabbage%20%28Ginger%20Curry%29.md)
+- [2026-12-25 Steam-Roasted Potatoes](batches/2026-12-25%20Steam-Roasted%20Potatoes.md)
 
 ## Nutrition labels
 

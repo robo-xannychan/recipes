@@ -28,9 +28,10 @@ Two-stage combi-steam oven roasted potatoes (steam bare first until fork-tender,
 ## Running Cooked-Yield Reference
 - **USDA raw potato (flesh and skin):** 77 kcal · 2.1P / 17.5C / 0.1F · 2.1 g fiber per 100 g.
 - **USDA raw broccoli:** 34 kcal · 2.8P / 6.6C / 0.4F · 2.6 g fiber per 100 g.
-- **Steam-roasted yield:** not yet weighed — will be updated after the first weighed batch.
+- **Steam-roasted Yukon potatoes:** **~79.5%** yield (Dec 25, 2026: 750 g raw → 596 g cooked).
+- **Staggered steamed + slight-char broccoli florets:** **~88.7%** yield (Dec 25, 2026: 203 g raw → 180 g cooked).
 
 ## Flavor Variations
-- *No dated batches logged yet.*
+- **2026-12-25:** Yukon potatoes (3 g oil) + staggered broccoli florets (1 g oil, slight-char option) — [batch log](batches/2026-12-25%20Steam-Roasted%20Potatoes.md).
 
 Dated cook logs with full ingredient weights and macros live in `batches/`.
