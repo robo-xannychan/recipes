@@ -29,6 +29,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Seasoned Roast Potatoes & Green Beans (Microwave + Air Fryer)](Seasoned%20Roast%20Potatoes%20%28Microwave%20%2B%20Air%20Fryer%29.md)
 - [Steam-Baked Hot Italian Chicken Sausage & Sweet Root Veggies](Steam-Baked%20Hot%20Italian%20Chicken%20Sausage%20%26%20Sweet%20Root%20Veggies.md)
 - [Steam-Baked Oyster Sauce Chicken and Scallion Rice](Steam-Baked%20Oyster%20Sauce%20Chicken%20and%20Scallion%20Rice.md)
+- [Steam-Roasted Potatoes](Steam-Roasted%20Potatoes.md)
 - [Stovetop Cornbread Stuffing (boxed)](Stovetop%20Cornbread%20Stuffing.md)
 - [Taco Beef with Southwest Veggies](Taco%20Beef%20with%20Southwest%20Veggies.md)
 - [Tamale Pie (from leftover taco beef)](Tamale%20Pie.md)
