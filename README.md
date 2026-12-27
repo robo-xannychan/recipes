@@ -23,6 +23,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Japanese Ground Beef Curry with Mushrooms (S&B Keema-Style)](Japanese%20Ground%20Beef%20Curry%20with%20Mushrooms%20%28S%26B%20Keema-Style%29.md)
 - [Miso Maple Butter](Miso%20Maple%20Butter.md)
 - [Oyakodon (Chicken Breast)](Oyakodon%20%28Chicken%20Breast%29.md)
+- [Pan-Steamed Broccoli](Pan-Steamed%20Broccoli.md)
 - [Pepper & Scallion Egg Scramble](Pepper%20%26%20Scallion%20Egg%20Scramble.md)
 - [Pork Loin & Sirloin Chop](Pork%20Loin%20%26%20Sirloin%20Chop.md)
 - [Sautéed Cabbage](Sauteed%20Cabbage.md)
@@ -76,6 +77,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [2026-12-23 Pepper & Scallion Egg Scramble (Weekday No-Veg)](batches/2026-12-23%20Pepper%20%26%20Scallion%20Egg%20Scramble%20%28Weekday%20No-Veg%29.md)
 - [2026-12-23 Sauteed Cabbage (Ginger Curry)](batches/2026-12-23%20Sauteed%20Cabbage%20%28Ginger%20Curry%29.md)
 - [2026-12-25 Steam-Roasted Potatoes](batches/2026-12-25%20Steam-Roasted%20Potatoes.md)
+- [2026-12-26 Pan-Steamed Broccoli](batches/2026-12-26%20Pan-Steamed%20Broccoli.md)
 
 ## Nutrition labels
 
