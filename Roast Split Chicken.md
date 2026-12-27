@@ -23,7 +23,8 @@ Convection-baked bone-in, skin-on split (halved) chicken in the Fotile ChefCubii
 
 ## Running Cooked-Yield Reference
 - **Cooked bone-in yield:** **~83.8%** of raw bone-in weight (Dec 26, 2026: 1,828 g raw → 1,531 g cooked bone-in; halves 1,005 g → 856 g and 823 g → 675 g).
-- **USDA roasted chicken, meat & skin (NDB 05009):** 239 kcal · 27.3P / 0C / 13.6F per 100 g edible (~68% edible / 32% bone refuse on bone-in cooked weight → **~163 kcal · 18.6P / 0C / 9.2F per 100 g cooked bone-in**).
+- **Edible yield (from cooked bone-in):** **~80.9% edible / 19.1% bone** (Dec 26, 2026: 1,531 g cooked bone-in − 292 g bones = 1,239 g edible meat & skin).
+- **USDA roasted chicken, meat & skin (NDB 05009):** 239 kcal · 27.3P / 0C / 13.6F per 100 g edible (→ **193 kcal · 22.1P / 0C / 11.0F per 100 g cooked bone-in** at 80.9% edible).
 
 ## Flavor Variations
 - **2026-12-26:** Albertsons butcher-counter lemon pepper pre-rubbed, excess fat & skin trimmed — [batch log](batches/2026-12-26%20Roast%20Split%20Chicken.md).
