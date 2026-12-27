@@ -26,6 +26,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Pan-Steamed Broccoli](Pan-Steamed%20Broccoli.md)
 - [Pepper & Scallion Egg Scramble](Pepper%20%26%20Scallion%20Egg%20Scramble.md)
 - [Pork Loin & Sirloin Chop](Pork%20Loin%20%26%20Sirloin%20Chop.md)
+- [Roast Split Chicken](Roast%20Split%20Chicken.md)
 - [Sautéed Cabbage](Sauteed%20Cabbage.md)
 - [Seasoned Roast Potatoes & Green Beans (Microwave + Air Fryer)](Seasoned%20Roast%20Potatoes%20%28Microwave%20%2B%20Air%20Fryer%29.md)
 - [Steam-Baked Hot Italian Chicken Sausage & Sweet Root Veggies](Steam-Baked%20Hot%20Italian%20Chicken%20Sausage%20%26%20Sweet%20Root%20Veggies.md)
@@ -78,6 +79,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [2026-12-23 Sauteed Cabbage (Ginger Curry)](batches/2026-12-23%20Sauteed%20Cabbage%20%28Ginger%20Curry%29.md)
 - [2026-12-25 Steam-Roasted Potatoes](batches/2026-12-25%20Steam-Roasted%20Potatoes.md)
 - [2026-12-26 Pan-Steamed Broccoli](batches/2026-12-26%20Pan-Steamed%20Broccoli.md)
+- [2026-12-26 Roast Split Chicken](batches/2026-12-26%20Roast%20Split%20Chicken.md)
 
 ## Nutrition labels
 
