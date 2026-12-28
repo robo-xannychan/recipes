@@ -15,7 +15,7 @@ Restaurant orders (Chipotle, McDonald's) are in Food/Eating Out.
 >
 > **Fruit** (9): #Mixed berries, blueberries + blackberries (fresh, ~50/50) · #Mixed berries, blueberries + blackberries + raspberries (fresh, ~1/3 each) · #Fuyu persimmon (fresh, Japanese) · #Blueberries (fresh, raw) · #Blackberries (fresh, raw) · #Raspberries (fresh, raw) · #Kirkland Signature Organic Applesauce Pouch, Apple (90 g pouch, Costco) · #Trader Joe's Soft & Juicy Mandarins (dried fruit, 6 oz / 170 g bag) · #Trader Joe's Dried Mango (sweetened)
 >
-> **Snacks & Sweets** (10): #Welch's Fruit Snacks (mixed fruit) · #Trader Joe's Oat Chocolate Bars with Crispy Rice & Cocoa Nibs · #Trader Joe's Honeycrisp Apple Granola · #Trader Joe's Mini Dark Chocolate Mint Stars · #Orion Turtle Chips, Mexican Street Corn · #Rice Krispies Treats, Homestyle (individually wrapped bar) · #Clif Bar, Caramel Chocolate Chip (68 g bar) · #Kirkland Signature Pumpkin Pie (Costco bakery) · #Creapure Creatine Monohydrate Gummies (brand not shown; blue hexagon gummies, black tub) · #Kirkland Signature Rice Crackers (Costco 32 oz / 907 g bag, Item #1984999)
+> **Snacks & Sweets** (11): #Welch's Fruit Snacks (mixed fruit) · #Trader Joe's Oat Chocolate Bars with Crispy Rice & Cocoa Nibs · #Trader Joe's Honeycrisp Apple Granola · #Trader Joe's Mini Dark Chocolate Mint Stars · #Orion Turtle Chips, Mexican Street Corn · #Rice Krispies Treats, Homestyle (individually wrapped bar) · #Clif Bar, Caramel Chocolate Chip (68 g bar) · #Kirkland Signature Pumpkin Pie (Costco bakery) · #Creapure Creatine Monohydrate Gummies (brand not shown; blue hexagon gummies, black tub) · #Kirkland Signature Rice Crackers (Costco 32 oz / 907 g bag, Item #1984999) · #Trader Joe's Snacky Clusters
 >
 > **Condiments & Sauces** (9): #365 Whole Foods Market Organic Dark Maple Syrup (Grade A, dark color robust taste, 32 fl oz) · #Maple Grove Farms Sugar Free Low Calorie Syrup, Original Flavor (natural & artificial maple flavor, a division of B&G Foods) · #Ha's Apple Farm Peach Jam (Tehachapi farmers market, 11 oz / 312 g jar) · #Local Hive So Cal Honey (raw & unfiltered) · #Taco seasoning (General Mills) · #Traeger Rub, Brown Sugar, Paprika & Garlic (7 oz / 198 g shaker) · #Marukome White Miso (tub) · #Heinz Turkey Gravy (jar) · #Trader Joe's Dijon Mustard with White Wine (13 oz / 369 g jar)
 >
@@ -344,6 +344,11 @@ Ingredients: maltitol, xylitol, water, pectin; less than 2% of natural flavors, 
 32 oz (2 lb / 907 g) bag, about 30 servings. Serving ½ cup (30 g): 130 kcal, 2 P / 23 C / 3.5 F (1 g sat, 0 g trans), 0 g fiber, 3 g sugar (2 g added), 0 mg cholesterol, 220 mg sodium. Vitamin D 0 mcg, calcium 5 mg, iron 0 mg, potassium 19 mg.
 Per 100 g: 433 kcal, 6.7 P / 76.7 C / 11.7 F (3.3 g sat), 0 g fiber, 10.0 g sugar (6.7 g added), 733 mg sodium. Per 10 g: 43 kcal, 0.7 P / 7.7 C / 1.2 F.
 Contains soy, sesame (9 cracker mix: Wasabi Crescent, Sesame Teriyaki Mochi, Sesame Half Moon, Chili Mochi, Soy Crescent, Sweet & Sour Twist, Soy Stick, Soy Nori Mochi, Miso Nori Round). No almond in ingredients/CONTAINS line, BUT the ALLERGEN INFORMATION box carries a shared-facility warning ("...also packages products ... nuts, milk, eggs ..." — corner partially folded in photo; check exact nut wording on bag if shared-facility cross-contact matters). Saved 2026-12-25, from package photos.
+
+## Trader Joe's Snacky Clusters
+8 oz (227 g) bag, 8 servings. Sea salt potato chips, corn chip dippers and mini pretzel nuggets mixed in milk chocolate. Serving 1 oz (30 g, about 4 pieces): 160 kcal, 2 P / 19 C / 8 F (3.5 g sat, 0 trans), <1 g fiber, 11 g sugar (9 g added), <5 mg cholesterol, 80 mg sodium. Vitamin D 0 mcg, calcium 40 mg, iron 0.7 mg, potassium 110 mg.
+Per 10 g: 53 kcal, 0.67 P / 6.3 C / 2.7 F. Per piece (~7.5 g): ~40 kcal.
+Contains milk, soy, wheat. ⚠️ Label says it may contain peanut, **almond**, cashew and other tree nuts (shared-line warning). Saved 2026-12-28, from package photos.
 
 **Condiments & Sauces**
 
