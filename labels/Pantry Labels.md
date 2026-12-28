@@ -350,11 +350,6 @@ Contains soy, sesame (9 cracker mix: Wasabi Crescent, Sesame Teriyaki Mochi, Ses
 Per 10 g: 53 kcal, 0.67 P / 6.3 C / 2.7 F. Per piece (~7.5 g): ~40 kcal.
 Contains milk, soy, wheat. ⚠️ Label says it may contain peanut, **almond**, cashew and other tree nuts (shared-line warning). Saved 2026-12-28, from package photos.
 
-## Trader Joe's Cinnamon Graham Crackers (tub, SKU 43871B)
-About 13 servings per container. Serving 3 pieces (36 g): 150 kcal, 2 P / 23 C / 6 F (0 g sat, 0 g trans), <1 g fiber, 8 g sugar (8 g added), 0 mg cholesterol, 90 mg sodium. Vitamin D 0%, calcium 0%, iron 4%, potassium 2%.
-Per 10 g: 42 kcal, 0.56 P / 6.4 C / 1.67 F. Per piece (~12 g): 50 kcal.
-Ingredients: unbleached enriched flour, cane sugar, whole wheat graham flour, canola oil, molasses, honey, baking soda, salt, soy lecithin, natural flavors, cinnamon-sugar topping. Contains soy, wheat. ⚠️ Label says it may contain traces of milk, egg, peanut, **almond**, cashew, coconut, hazelnut, macadamia, pecan, pine nut, pistachio, walnut. Saved 2026-12-28, from package photo (Mikey).
-
 **Condiments & Sauces**
 
 ## 365 Whole Foods Market Organic Dark Maple Syrup (Grade A, dark color robust taste, 32 fl oz)
@@ -472,3 +467,10 @@ Use to convert cooked weights back to raw for logging. Air fried unless noted.
 | Baby bell peppers | 120 g | 62 g | ~0.52 | 2026-11-21 |
 | Frozen sweet potato fries (Russet House) | 180 g frozen | 85 g | ~0.47 | 2026-11-21 |
 | Taco beef with Southwest veggies (2 lb 90/10 beef, drained) | — | 1,175 g batch | see recipe | 2026-11 |
+
+## Trader Joe's Cinnamon Graham Crackers (tub, SKU 43871B)
+About 13 servings per container. Serving 3 pieces (36 g): 150 kcal, 2 P / 23 C / 6 F (0 g sat, 0 g trans), <1 g fiber, 8 g sugar (8 g added), 0 mg cholesterol, 90 mg sodium. Vitamin D 0%, calcium 0%, iron 4%, potassium 2%.
+Per 10 g: 42 kcal, 0.56 P / 6.4 C / 1.67 F. Per piece (~12 g): 50 kcal.
+Ingredients: unbleached enriched flour, cane sugar, whole wheat graham flour, canola oil, molasses, honey, baking soda, salt, soy lecithin, natural flavors, cinnamon-sugar topping. Contains soy, wheat. ⚠️ Label says it may contain traces of milk, egg, peanut, **almond**, cashew, coconut, hazelnut, macadamia, pecan, pine nut, pistachio, walnut. Saved 2026-12-28, from package photo (Mikey).
+
+**Condiments & Sauces**
