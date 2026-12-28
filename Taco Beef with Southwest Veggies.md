@@ -1,23 +1,28 @@
+---
+type: recipe
+protein: ground-beef
+method: [stovetop, simmer]
+appliance: stovetop
+---
 # Taco Beef with Southwest Veggies
 
-**Cooked yield:** 1,175 g (weigh portions on the scale)
+Taco beef skillet: 90/10 ground beef browned and drained, simmered with broth, taco seasoning, and Southwest veggies.
 
-## Ingredients
-| Ingredient | Amount | kcal | P | C | F | Fiber |
-|---|---|---|---|---|---|---|
-| 90/10 ground beef (cooked & drained, ~30% fat removed) | 2 lb raw (907 g) | 1,363 | 181 | 0 | 65 | 0 |
-| Chicken broth | 1½ cup | 22 | 3 | 1.5 | 0.5 | 0 |
-| Taco seasoning (General Mills, 15 kcal / 2 tsp) | ½ cup (~60 g) | 180 | 0 | 36 | 0 | 0 |
-| Minced garlic | 2 tbsp (~17 g) | 25 | 1 | 5.5 | 0 | 0.3 |
-| C&W Ultimate Southwest veggie blend (frozen) | 125 g | 137 | 5.5 | 25 | 0.7 | 5.5 |
-| Scallions (3 stalks, ~45 g) | 3 | 14 | 1 | 3 | 0 | 1 |
-| **Total** | | **1,741** | **191** | **71** | **66** | **7** |
+## Temps & Times
+- **Appliance:** stovetop skillet.
+- **Temps & times:** not recorded. Brown and drain the beef, then simmer until the liquid reduces.
 
-## Per 100 g cooked
-**148 kcal · 16.3 g protein · 6.0 g carbs · 5.6 g fat · 0.6 g fiber**
+## Base Method
+Brown and drain the beef, add the broth, taco seasoning, and other seasonings, then stir in the veggies and simmer until the liquid reduces.
 
-Quick portions:
-- 150 g: 222 kcal, 24P / 9C / 8.5F
-- 200 g: 296 kcal, 33P / 12C / 11F
+## Running Cooked-Yield Reference
+- **Weighed cooked batches:** Nov 16 original (2 lb beef) **1,175 g**; Dec 2 extra-veg (1⅓ lb) **925 g**; Dec 12 extra cabbage (1⅓ lb) **992 g**.
+- **Per 100 g cooked:** **~127–148 kcal** · ~13–16P / 6–7C / 4.5–5.6F (Nov 16: 148; Dec 2: 133; Dec 12: 127).
+- If a batch isn't weighed cooked, estimate from the closest dated batch by beef amount and veggies, and label it estimated. Leftover taco beef used in other dishes (tamale pie, green beans, scrambles) is counted at its batch's per-100 g cooked value.
 
-Notes: high sodium (seasoning alone ~3,360 mg for the batch). Fat is drained (estimate). Lower-fat option: 93/7 beef.
+## Flavor Variations
+- [2026-11-16 — Original (2 lb)](batches/2026-11-16%20Taco%20Beef%20with%20Southwest%20Veggies%20%28Original%202%20lb%29.md) — 2 lb beef, minced garlic
+- [2026-12-02 — Extra-Veg (1⅓ lb)](batches/2026-12-02%20Taco%20Beef%20with%20Southwest%20Veggies%20%28Extra-Veg%29.md) — 1⅓ lb beef, cabbage, garlic powder, Traeger rub
+- [2026-12-12 — Extra Cabbage Variation (155 g cabbage)](batches/2026-12-12%20Taco%20Beef%20with%20Southwest%20Veggies%20%28Extra%20Cabbage%29.md) — Dec 2 batch with 155 g cabbage
+
+Dated cook logs with full ingredient weights and macros live in `batches/`.

@@ -1,8 +1,28 @@
+---
+type: recipe
+protein: none
+method: [microwave, air-fryer]
+appliance: [microwave, air-fryer]
+---
 # Seasoned Roast Potatoes & Green Beans (Microwave + Air Fryer)
 
-**Serves:** 2–3 · **Raw potatoes:** 957 g (~2 lb) · **Cooked yield:** 800 g (potatoes + green beans)
+Seasoned roast potatoes with green beans. Serves 2–3.
 
-## Ingredients
+## Temps & Times
+- **Microwave:** high, **5–7 min** to parcook, tossing halfway (covered with cling wrap).
+- **Air fryer:** **380°F**, **10–20 min**, adding the green beans for the last **5 min**.
+
+## Base Method
+1. Toss everything together.
+2. Lay out in a single layer (as much as possible) and cover with cling wrap.
+3. Microwave on high for 5–7 min to parcook, tossing halfway.
+4. Air fry at 380 °F for 10–20 min, adding the green beans for the last 5 min.
+
+## Running Cooked-Yield Reference
+- **Dec 1, 2026:** 957 g raw potatoes + 217 g green beans → **800 g cooked**. Per 100 g cooked: **109 kcal** · 3.0P / 23.6C / 0.9F · 3.4 g fiber.
+- Potatoes only (no beans), cooked: ~133 kcal · 3.3P / 28.7C / 1.0F per 100 g.
+
+## Reference Ingredients & Macros
 | Ingredient | Amount | kcal | P | C | F | Fiber |
 |---|---|---|---|---|---|---|
 | Potatoes, raw, with skin | 957 g | 737 | 19.1 | 167.5 | 1.0 | 20.1 |
@@ -16,19 +36,7 @@
 
 Sodium is roughly 1,600 mg from salt plus ~1,900 mg from the rub, so about 3,500 mg for the whole batch.
 
-## Steps
-1. Toss everything together.
-2. Lay out in a single layer (as much as possible) and cover with cling wrap.
-3. Microwave on high for 5–7 min to parcook, tossing halfway.
-4. Air fry at 380 °F for 10–20 min, adding the green beans for the last 5 min.
+## Flavor Variations
+- [2026-12-01 — First cook](batches/2026-12-01%20Seasoned%20Roast%20Potatoes%20%26%20Green%20Beans.md)
 
-## Per 100 g cooked
-**109 kcal · 3.0 g protein · 23.6 g carbs · 0.9 g fat · 3.4 g fiber**
-
-Quick portions: 200 g ≈ 219 kcal, 5.9P / 47.2C / 1.7F, 6.7 g fiber; 267 g (1/3) ≈ 291 kcal.
-
-Per serving: 1/2 batch ≈ 437 kcal, 11.8P / 94.4C / 3.4F, 13.5 g fiber; 1/3 batch ≈ 291 kcal, 7.9P / 62.9C / 2.3F, 9.0 g fiber.
-
-Notes: first made 2026-12-01 (recipe by Patricia). Potato type not specified; USDA raw potato with skin used (77 kcal/100 g).
-
-Potatoes only (no beans), cooked: ~133 kcal · 3.3P / 28.7C / 1.0F · 3.5 g fiber per 100 g. Leftovers Dec 1: 290 g ≈ 387 kcal, 9.5P / 83.2C / 3.0F, 10.1 g fiber.
+Dated cook logs with full ingredient weights and macros live in `batches/`.
