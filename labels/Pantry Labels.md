@@ -474,3 +474,14 @@ Per 10 g: 42 kcal, 0.56 P / 6.4 C / 1.67 F. Per piece (~12 g): 50 kcal.
 Ingredients: unbleached enriched flour, cane sugar, whole wheat graham flour, canola oil, molasses, honey, baking soda, salt, soy lecithin, natural flavors, cinnamon-sugar topping. Contains soy, wheat. ⚠️ Label says it may contain traces of milk, egg, peanut, **almond**, cashew, coconut, hazelnut, macadamia, pecan, pine nut, pistachio, walnut. Saved 2026-12-28, from package photo (Mikey).
 
 **Condiments & Sauces**
+
+## Trader Joe's Miso Crunch Chopped Salad Kit (13.5 oz / 383 g bag, SKU# 74174)
+- About 4 servings per container (3.83 exact at 100 g/serving). Serving size: 1 cup salad + dressing (100 g).
+- **Combined (exact, per 100 g):** 170 kcal, 3 P / 16 C / 11 F (1.5 g sat, 0 g trans), 2 g fiber, 6 g sugar (3 g added), <5 mg cholesterol, 270 mg sodium, Ca 60 mg, Fe 1.5 mg, K 180 mg.
+- **Salad + crunch toppings only (per 1-cup serving, exact from label):** 100 kcal, 3 P / 13 C / 5 F (1 g sat, 0 g trans), 2 g fiber, 2 g sugar (0 g added), 0 mg cholesterol, 60 mg sodium, Ca 50 mg, Fe 1.4 mg, K 160 mg.
+- **Sesame miso dressing only (per serving, exact difference):** 70 kcal, 0 P / 3 C / 6 F (0.5 g sat, 0 g trans), 0 g fiber, ~3–4 g sugar (3 g added), <5 mg cholesterol, 210 mg sodium.
+- **Per-100 g split (estimated until dressing packet is weighed, assuming ~80 g salad + ~20 g dressing per 100 g serving):**
+  - Salad + crunch toppings: ~125 kcal, 3.8 P / 16.3 C / 6.3 F, 2.5 g fiber, 75 mg sodium per 100 g.
+  - Sesame miso dressing: ~350 kcal, 0 P / 15.0 C / 30.0 F, 0 g fiber, 1,050 mg sodium per 100 g.
+- Ingredients: green cabbage, red cabbage, carrots, kale, chow mein noodles (wheat, soybean/canola oil, barley flour), dry roasted cashews, sesame seeds; dressing (soybean/canola oil, cane sugar, soy sauce, miso, rice/apple cider/distilled vinegar, egg yolk, garlic, sesame oil, spices incl. mustard). Contains egg, soy, sesame, wheat, cashew. No almond listed.
+- Source: package label photos, saved 2026-12-28.
