@@ -485,3 +485,8 @@ Ingredients: unbleached enriched flour, cane sugar, whole wheat graham flour, ca
   - **Sesame miso dressing (per 100 g):** **383 kcal**, 0 P / 16.4 C / 32.8 F (2.7 g sat), 0 g fiber, ~16.4 g added sugar, 1,149 mg sodium. *(Whole packet ~70 g: 268 kcal, 0 P / 11.5 C / 23.0 F, 804 mg sodium.)*
 - Ingredients: green cabbage, red cabbage, carrots, kale, chow mein noodles (wheat, soybean/canola oil, barley flour), dry roasted cashews, sesame seeds; dressing (soybean/canola oil, cane sugar, soy sauce, miso, rice/apple cider/distilled vinegar, egg yolk, garlic, sesame oil, spices incl. mustard). Contains egg, soy, sesame, wheat, cashew. No almond listed.
 - Source: package label photos, saved 2026-12-28.
+
+## Trader Joe's Organic Tomato & Roasted Red Pepper Soup (32 fl oz / 946 mL carton)
+About 4 servings per container. Serving 1 cup (240 mL / ~245 g): 110 kcal, 3 P / 17 C / 3 F (1.5 g sat, 0 g trans), 2 g fiber, 13 g sugar (4 g added), 10 mg cholesterol, 650 mg sodium. Vitamin D 0 mcg, calcium 100 mg, iron 0.5 mg, potassium 520 mg.
+Per 100 mL: 46 kcal, 1.25 P / 7.1 C / 1.25 F, 0.8 g fiber, 271 mg sodium.
+Ingredients: water, organic tomato puree, organic nonfat dry milk, organic cream, organic red bell peppers, organic cane sugar, organic roasted red bell peppers, organic roasted garlic puree, organic rice starch, sea salt, organic unsalted butter, sodium citrate, organic garlic powder, organic onion powder, organic black pepper, organic cayenne pepper. Contains milk; gluten free; no almond listed. Saved 2026-12-28, from carton photos.
