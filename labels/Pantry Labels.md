@@ -480,8 +480,8 @@ Ingredients: unbleached enriched flour, cane sugar, whole wheat graham flour, ca
 - **Combined (exact, per 100 g):** 170 kcal, 3 P / 16 C / 11 F (1.5 g sat, 0 g trans), 2 g fiber, 6 g sugar (3 g added), <5 mg cholesterol, 270 mg sodium, Ca 60 mg, Fe 1.5 mg, K 180 mg.
 - **Salad + crunch toppings only (per 1-cup serving, exact from label):** 100 kcal, 3 P / 13 C / 5 F (1 g sat, 0 g trans), 2 g fiber, 2 g sugar (0 g added), 0 mg cholesterol, 60 mg sodium, Ca 50 mg, Fe 1.4 mg, K 160 mg.
 - **Sesame miso dressing only (per serving, exact difference):** 70 kcal, 0 P / 3 C / 6 F (0.5 g sat, 0 g trans), 0 g fiber, ~3–4 g sugar (3 g added), <5 mg cholesterol, 210 mg sodium.
-- **Per-100 g split (estimated until dressing packet is weighed, assuming ~80 g salad + ~20 g dressing per 100 g serving):**
-  - Salad + crunch toppings: ~125 kcal, 3.8 P / 16.3 C / 6.3 F, 2.5 g fiber, 75 mg sodium per 100 g.
-  - Sesame miso dressing: ~350 kcal, 0 P / 15.0 C / 30.0 F, 0 g fiber, 1,050 mg sodium per 100 g.
+- **Per-100 g split (weighed Dec 28, 2026: 72 g gross dressing packet → ~70 g net dressing + ~313 g salad & toppings in 383 g bag; ~18.3 g dressing + ~81.7 g salad per 100 g serving):**
+  - **Salad + crunch toppings (per 100 g):** **122 kcal**, 3.7 P / 15.9 C / 6.1 F (1.2 g sat), 2.4 g fiber, 2.4 g sugar (0 g added), 73 mg sodium. *(Whole bag ~313 g: 383 kcal, 11.5 P / 49.8 C / 19.2 F, 7.7 g fiber.)*
+  - **Sesame miso dressing (per 100 g):** **383 kcal**, 0 P / 16.4 C / 32.8 F (2.7 g sat), 0 g fiber, ~16.4 g added sugar, 1,149 mg sodium. *(Whole packet ~70 g: 268 kcal, 0 P / 11.5 C / 23.0 F, 804 mg sodium.)*
 - Ingredients: green cabbage, red cabbage, carrots, kale, chow mein noodles (wheat, soybean/canola oil, barley flour), dry roasted cashews, sesame seeds; dressing (soybean/canola oil, cane sugar, soy sauce, miso, rice/apple cider/distilled vinegar, egg yolk, garlic, sesame oil, spices incl. mustard). Contains egg, soy, sesame, wheat, cashew. No almond listed.
 - Source: package label photos, saved 2026-12-28.
