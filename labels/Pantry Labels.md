@@ -17,7 +17,7 @@ Restaurant orders (Chipotle, McDonald's) are in Food/Eating Out.
 >
 > **Snacks & Sweets** (11): #Welch's Fruit Snacks (mixed fruit) · #Trader Joe's Oat Chocolate Bars with Crispy Rice & Cocoa Nibs · #Trader Joe's Honeycrisp Apple Granola · #Trader Joe's Mini Dark Chocolate Mint Stars · #Orion Turtle Chips, Mexican Street Corn · #Rice Krispies Treats, Homestyle (individually wrapped bar) · #Clif Bar, Caramel Chocolate Chip (68 g bar) · #Kirkland Signature Pumpkin Pie (Costco bakery) · #Creapure Creatine Monohydrate Gummies (brand not shown; blue hexagon gummies, black tub) · #Kirkland Signature Rice Crackers (Costco 32 oz / 907 g bag, Item #1984999) · #Trader Joe's Snacky Clusters
 >
-> **Condiments & Sauces** (9): #365 Whole Foods Market Organic Dark Maple Syrup (Grade A, dark color robust taste, 32 fl oz) · #Maple Grove Farms Sugar Free Low Calorie Syrup, Original Flavor (natural & artificial maple flavor, a division of B&G Foods) · #Ha's Apple Farm Peach Jam (Tehachapi farmers market, 11 oz / 312 g jar) · #Local Hive So Cal Honey (raw & unfiltered) · #Taco seasoning (General Mills) · #Traeger Rub, Brown Sugar, Paprika & Garlic (7 oz / 198 g shaker) · #Marukome White Miso (tub) · #Heinz Turkey Gravy (jar) · #Trader Joe's Dijon Mustard with White Wine (13 oz / 369 g jar)
+> **Condiments & Sauces** (10): #365 Whole Foods Market Organic Dark Maple Syrup (Grade A, dark color robust taste, 32 fl oz) · #Maple Grove Farms Sugar Free Low Calorie Syrup, Original Flavor (natural & artificial maple flavor, a division of B&G Foods) · #Ha's Apple Farm Peach Jam (Tehachapi farmers market, 11 oz / 312 g jar) · #Local Hive So Cal Honey (raw & unfiltered) · #Taco seasoning (General Mills) · #Traeger Rub, Brown Sugar, Paprika & Garlic (7 oz / 198 g shaker) · #Trader Joe's Tiny Grain Cinnamon Sugar (3.1 oz / 88 g jar) · #Marukome White Miso (tub) · #Heinz Turkey Gravy (jar) · #Trader Joe's Dijon Mustard with White Wine (13 oz / 369 g jar)
 >
 > **Drinks** (8): #Momo Pre-Workout, White Peach · #Momo Pre-Workout, Yuzu Sour · #Ghost Energy, Peach (16 fl oz can) · #Vinacafé 3-in-1 Instant Coffee Mix (20 g packet) · #Coffee mate Zero Sugar Hazelnut creamer (Nestlé, 32 fl oz / 946 mL) · #Coffee mate Original powdered creamer (Nestlé) · #International Delight Half & Half creamer single (Danone) · #Planet Oat Oatmilk Creamer — French Vanilla
 >
@@ -384,6 +384,11 @@ Gluten free. Dist. by General Mills Sales, Inc. Saved 2026-11-17, from package p
 Label: serving 1/4 tsp (1 g), 198 servings. 0 kcal, 0 F, 190 mg sodium (8% DV), 0 C, 0 P per serving (label rounds down).
 Ingredients: salt, cane sugar, spices (including basil), brown sugar, paprika, garlic, chili pepper, sunflower oil, cane molasses. Gluten free.
 For larger amounts, estimate ~1 kcal/g (≈0.25 g carbs/g, from the sugars) and ~190 mg sodium per gram, so 10 g ≈ 10 kcal, 2.5 g carbs, ~1,900 mg sodium. Saved 2026-12-01.
+
+## Trader Joe's Tiny Grain Cinnamon Sugar (3.1 oz / 88 g jar)
+Serving 1 tsp (4 g), about 22 servings per jar: 15 kcal, 0 P / 4 C / 0 F, 3 g total sugars (3 g added), 0 mg sodium. Net wt 3.1 oz (88 g).
+Per 2 g: 7.5 kcal, 0 P / 2 C / 0 F, 1.5 g sugar.
+Ingredients: fine cane sugar blended with Vietnamese cinnamon. Pareve. Saved 2026-12-30, from label photo.
 
 ## Marukome White Miso (tub)
 - Serving 1 tbsp (15 g): 20 kcal, 1P / 2C / 0.5F (0 sat), 1 g fiber, 2 g sugar (0 added), 770 mg sodium; about 25 servings per container.
