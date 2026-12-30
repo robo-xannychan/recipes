@@ -50,3 +50,8 @@ Assumes the glaze reduced to ~100 g in the pan, so ~46 g of it ended up in the s
 - **Per 100 g:** **264 kcal · 0.4 g protein · 75.1 g carbs · 0.3 g fat**
 - **Per 1 tbsp (~20 g):** 53 kcal · 15.0 C
 - **Whole (67 g):** 177 kcal · 0.3 P / 50.3 C / 0.2 F
+
+## Side: Boiled Buttered Yukon Potatoes (served with this dinner)
+- 507 g raw Yukon potatoes (USDA) → **495 g boiled**, then tossed with **15 g Kirkland salted butter** (label) → **~510 g**.
+- **Whole batch:** 497 kcal · 10.4 P / 88.7 C / 12.3 F · 10.6 g fiber · ~107 mg sodium from butter (cooking salt not counted)
+- **Per 100 g (buttered):** **97 kcal · 2.0 g protein · 17.4 g carbs · 2.4 g fat · 2.1 g fiber**
