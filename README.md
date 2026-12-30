@@ -81,6 +81,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [2026-12-25 Steam-Roasted Potatoes](batches/2026-12-25%20Steam-Roasted%20Potatoes.md)
 - [2026-12-26 Pan-Steamed Broccoli](batches/2026-12-26%20Pan-Steamed%20Broccoli.md)
 - [2026-12-26 Roast Split Chicken](batches/2026-12-26%20Roast%20Split%20Chicken.md)
+- [2026-12-29 Maple-Glazed Pork Tenderloin](batches/2026-12-29%20Maple-Glazed%20Pork%20Tenderloin.md)
 
 ## Nutrition labels
 

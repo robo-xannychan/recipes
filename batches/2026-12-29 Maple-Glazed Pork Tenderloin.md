@@ -1,0 +1,38 @@
+---
+type: batch
+date: 2026-12-29
+base: "Maple-Glazed Pork Tenderloin"
+variation: "Hormel loin filet, sake + vanilla + hot honey glaze"
+---
+# 2026-12-29 — Maple-Glazed Pork Tenderloin
+
+[Base Recipe](../Maple-Glazed%20Pork%20Tenderloin.md)
+
+**Variation:** Hormel Original Pork Loin Filet (pre-brined), glaze adapted for what was on hand: sake for bourbon (plus vanilla for warmth), spicy brown mustard for whole-grain, a little Mike's Hot Honey (Extra Hot) for the cayenne.
+
+## Method (as cooked)
+1. Preheat Fotile to **325°F**, timer 30 min.
+2. Pat the 745 g pork dry and season with black pepper (no salt, since it's brined).
+3. Mix 2 tbsp cornstarch + 2 tsp sugar and coat the pork. **Less than ¼ of the mix was used.**
+4. Heat 1 tsp oil to smoking in a 10" skillet over medium-high; sear all sides 2–3 min each, then set aside.
+5. Add the glaze to the hot pan and cook, stirring, until slightly reduced. Return the pork and turn to coat.
+6. Move to a parchment-lined tray and roast **20–30 min** until **145°F** at the thickest point.
+
+## Ingredients
+
+| Ingredient | Amount | kcal | P | C | F | Fiber |
+|---|---|---|---|---|---|---|
+| Hormel Original Pork Loin Filet (label, raw) | 745 g | 798 | 139.7 | 6.7 | 26.6 | 0 |
+| Cornstarch + sugar coating (USDA, ≤¼ of 2 tbsp + 2 tsp used) | ~6 g | 23 | 0 | 5.8 | 0 | 0 |
+| Oil | 1 tsp (4.5 g) | 40 | 0 | 0 | 4.5 | 0 |
+| Maple syrup (USDA) | 80 g | 208 | 0 | 67.1 | 0.1 | 0 |
+| Spicy brown mustard (USDA) | 9 g | 5 | 0.5 | 0.5 | 0.3 | 0.3 |
+| Sake (USDA) | 10 mL | 13 | 0 | 0.5 | 0 | 0 |
+| Apple cider vinegar | 11 mL | 2 | 0 | 0.1 | 0 | 0 |
+| Vanilla extract (USDA) | 2 g | 6 | 0 | 0.3 | 0 | 0 |
+| Mike's Hot Honey Extra Hot (honey estimate) | 4 g | 12 | 0 | 3.3 | 0 | 0 |
+| **Total (batch)** | **cooked weight pending** | **1,107** | **140.2** | **84.3** | **31.5** | **0.3** |
+
+Sodium: ~4,120 mg from the brined pork (label 620 mg per 112 g), plus ~100 mg from the mustard.
+
+Notes: Coating counted as a full ¼ of the mix, so that line is an upper bound. Totals assume all of the glaze ends up eaten; some will stay on the parchment, so actual intake is slightly lower. Black pepper isn't counted. Per-100 g cooked numbers will be added once the cooked weight comes in.

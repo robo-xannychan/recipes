@@ -40,6 +40,6 @@ Adapted from *America's Test Kitchen: Cooking for Two* — stovetop sear with a 
 - **Cooked yield:** not yet weighed — will be updated after tonight's cook.
 
 ## Flavor Variations
-- *No dated batches logged yet.*
+- **2026-12-29:** Hormel loin filet (745 g); sake + ¼ tsp vanilla for bourbon, spicy brown mustard, ½ tsp Mike's Hot Honey for cayenne; 325°F `Conv. Bake` — [batch log](batches/2026-12-29%20Maple-Glazed%20Pork%20Tenderloin.md).
 
 Dated cook logs with full ingredient weights and macros live in `batches/`.
