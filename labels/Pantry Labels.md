@@ -471,6 +471,7 @@ Use to convert cooked weights back to raw for logging. Air fried unless noted.
 | Brussels sprouts | 300 g | 200 g | ~0.67 | 2026-11-21 |
 | Baby bell peppers | 120 g | 62 g | ~0.52 | 2026-11-21 |
 | Frozen sweet potato fries (Russet House) | 180 g frozen | 85 g | ~0.47 | 2026-11-21 |
+| Yukon potatoes, boiled | 507 g | 495 g | ~0.98 | 2026-12-29 |
 | Taco beef with Southwest veggies (2 lb 90/10 beef, drained) | — | 1,175 g batch | see recipe | 2026-11 |
 
 ## Trader Joe's Cinnamon Graham Crackers (tub, SKU 43871B)
