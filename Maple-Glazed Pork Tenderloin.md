@@ -37,8 +37,8 @@ Adapted from *America's Test Kitchen: Cooking for Two* — stovetop sear with a 
 
 ## Running Cooked-Yield Reference
 - **Hormel Original Pork Loin Filet (label, raw):** 107 kcal · 18.8P / 0.9C / 3.6F · 554 mg Na per 100 g raw (24 oz / 680 g pack = 729 kcal · 127.5P / 6.1C / 24.3F).
-- **Cooked yield (Hormel loin filet, glaze coating included):** **~95.4%** (2026-12-29: 745 g raw → 711 g cooked; ~140 kcal · 19.7P / 7.2C / 4.4F per 100 g cooked).
-- **Side glaze (1× glaze + ~1 tbsp honey):** ~67 g, ~264 kcal per 100 g.
+- **Cooked yield (Hormel loin filet, glaze coating included):** **~95.4%** (2026-12-29: 745 g raw → 711 g cooked; ~133 kcal · 19.7P / 5.3C / 4.4F per 100 g cooked).
+- **Side glaze (1× glaze + ¼ tsp honey):** ~67 g, ~247 kcal per 100 g.
 
 ## Flavor Variations
 - **2026-12-29:** Hormel loin filet (745 g); sake + ¼ tsp vanilla for bourbon, spicy brown mustard, ½ tsp Mike's Hot Honey for cayenne; 325°F `Conv. Bake` — [batch log](batches/2026-12-29%20Maple-Glazed%20Pork%20Tenderloin.md).
