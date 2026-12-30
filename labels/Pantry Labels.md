@@ -495,3 +495,10 @@ Ingredients: unbleached enriched flour, cane sugar, whole wheat graham flour, ca
 About 4 servings per container. Serving 1 cup (240 mL / ~245 g): 110 kcal, 3 P / 17 C / 3 F (1.5 g sat, 0 g trans), 2 g fiber, 13 g sugar (4 g added), 10 mg cholesterol, 650 mg sodium. Vitamin D 0 mcg, calcium 100 mg, iron 0.5 mg, potassium 520 mg.
 Per 100 mL: 46 kcal, 1.25 P / 7.1 C / 1.25 F, 0.8 g fiber, 271 mg sodium.
 Ingredients: water, organic tomato puree, organic nonfat dry milk, organic cream, organic red bell peppers, organic cane sugar, organic roasted red bell peppers, organic roasted garlic puree, organic rice starch, sea salt, organic unsalted butter, sodium citrate, organic garlic powder, organic onion powder, organic black pepper, organic cayenne pepper. Contains milk; gluten free; no almond listed. Saved 2026-12-28, from carton photos.
+
+## Hormel Original Pork Loin Filet (24 oz / 1.5 lb / 680 g, UPC 037600217606)
+- 6 servings per container. Serving size: 4 oz (112 g) raw: **120 kcal**, 21 P / 1 C / 4 F (1.5 g sat, 0 g trans), 0 g fiber, 1 g sugar (1 g added), 45 mg cholesterol, 620 mg sodium, Fe 0.4 mg (2%), K 380 mg (8%).
+- **Per 100 g raw:** **107 kcal**, 18.8 P / 0.9 C / 3.6 F (1.3 g sat), 0 g fiber, 0.9 g sugar, 554 mg sodium.
+- **Whole 680 g package (6.07 servings):** 729 kcal, 127.5 P / 6.1 C / 24.3 F, 3,764 mg sodium.
+- Marinated with up to 30% added solution (pork broth, dried vinegar, soybean oil, yeast extract, cultured dextrose, maltodextrin, salt, flavoring, cornstarch). No almond or tree nuts listed.
+- Source: package label photos, saved 2026-12-29.

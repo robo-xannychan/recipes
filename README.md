@@ -21,6 +21,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Greek Yogurt & Berry Maple Bowl](Greek%20Yogurt%20%26%20Berry%20Maple%20Bowl.md)
 - [High-Protein Chicken Fried Rice (Low-Fat)](High-Protein%20Chicken%20Fried%20Rice.md)
 - [Japanese Ground Beef Curry with Mushrooms (S&B Keema-Style)](Japanese%20Ground%20Beef%20Curry%20with%20Mushrooms%20%28S%26B%20Keema-Style%29.md)
+- [Maple-Glazed Pork Tenderloin](Maple-Glazed%20Pork%20Tenderloin.md)
 - [Miso Maple Butter](Miso%20Maple%20Butter.md)
 - [Oyakodon (Chicken Breast)](Oyakodon%20%28Chicken%20Breast%29.md)
 - [Pan-Steamed Broccoli](Pan-Steamed%20Broccoli.md)
