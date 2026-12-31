@@ -27,6 +27,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Pan-Steamed Broccoli](Pan-Steamed%20Broccoli.md)
 - [Pepper & Scallion Egg Scramble](Pepper%20%26%20Scallion%20Egg%20Scramble.md)
 - [Pork Loin & Sirloin Chop](Pork%20Loin%20%26%20Sirloin%20Chop.md)
+- [Potatoes with Soy Sauce and Butter (Jaga Bata)](Potatoes%20with%20Soy%20Sauce%20and%20Butter%20%28Jaga%20Bata%29.md)
 - [Roast Split Chicken](Roast%20Split%20Chicken.md)
 - [Sautéed Cabbage](Sauteed%20Cabbage.md)
 - [Seasoned Roast Potatoes & Green Beans (Microwave + Air Fryer)](Seasoned%20Roast%20Potatoes%20%28Microwave%20%2B%20Air%20Fryer%29.md)
