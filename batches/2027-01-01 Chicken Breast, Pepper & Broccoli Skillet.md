@@ -24,7 +24,9 @@ Served with ~600 g sweet potato roasted whole in the air fryer (see the side sec
 | Mike's Hot Honey Extra Hot (honey estimate) | 3 g | 9 | 0 | 2.5 | 0 | 0 |
 | Broccoli florets (USDA raw) | 125 g | 43 | 3.5 | 8.3 | 0.5 | 3.3 |
 | Garlic powder, Traeger rub, MSG, poultry herbs, salt, pepper | unmeasured | ~0 | 0 | 0 | 0 | 0 |
-| **Total (skillet)** | **cooked weight pending** | **744** | **113.0** | **29.1** | **18.0** | **7.3** |
+| Cornstarch, to thicken the sauce (USDA) | 1 tsp (~2.7 g) | 10 | 0 | 2.5 | 0 | 0 |
+| Honey, to finish (USDA) | 4 g | 12 | 0 | 3.3 | 0 | 0 |
+| **Total (skillet)** | **cooked weight pending** | **766** | **113.0** | **34.9** | **18.0** | **7.3** |
 
 Notes: Bell pepper color wasn't specified, so red was used (green would be ~6 kcal less). Sodium from the rub, salt, and MSG isn't counted.
 
