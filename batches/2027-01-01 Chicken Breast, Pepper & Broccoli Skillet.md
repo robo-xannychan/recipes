@@ -34,6 +34,9 @@ Notes: Bell pepper color wasn't specified, so red was used (green would be ~6 kc
 - ~937 g total raw ingredients (including broth) → **810 g cooked** (86.4%)
 - **Per 100 g cooked:** **95 kcal · 14.0 g protein · 4.3 g carbs · 2.2 g fat · 0.9 g fiber**
 - **Half batch (405 g):** 383 kcal · 56.5 P / 17.5 C / 9.0 F · 3.7 g fiber
+- **Leftover sauce not eaten:** ~47 g left in the pan. Estimated at ~45 kcal per 100 g (broth, Dijon, honey, cornstarch, pan juices), so ~21 kcal · 0.5 P / 4.0 C / 0.5 F.
+- **Served portion (810 − 47 = 763 g):** 745 kcal · 112.5 P / 30.9 C / 17.5 F · 7.3 g fiber → **98 kcal · 14.7 g protein · 4.0 g carbs · 2.3 g fat · 1.0 g fiber per 100 g**. Use these for plated portions.
+- **Half of served (~382 g):** 372 kcal · 56.3 P / 15.5 C / 8.8 F · 3.7 g fiber
 
 ## Side: Air-Fried Whole Sweet Potato
 - ~600 g raw (USDA): **516 kcal · 9.4 P / 120.6 C / 0.3 F · 18.0 g fiber**
