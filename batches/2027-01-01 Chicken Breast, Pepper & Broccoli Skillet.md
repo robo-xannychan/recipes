@@ -26,9 +26,14 @@ Served with ~600 g sweet potato roasted whole in the air fryer (see the side sec
 | Garlic powder, Traeger rub, MSG, poultry herbs, salt, pepper | unmeasured | ~0 | 0 | 0 | 0 | 0 |
 | Cornstarch, to thicken the sauce (USDA) | 1 tsp (~2.7 g) | 10 | 0 | 2.5 | 0 | 0 |
 | Honey, to finish (USDA) | 4 g | 12 | 0 | 3.3 | 0 | 0 |
-| **Total (skillet)** | **cooked weight pending** | **766** | **113.0** | **34.9** | **18.0** | **7.3** |
+| **Total (skillet)** | **810 g cooked** | **766** | **113.0** | **34.9** | **18.0** | **7.3** |
 
 Notes: Bell pepper color wasn't specified, so red was used (green would be ~6 kcal less). Sodium from the rub, salt, and MSG isn't counted.
+
+## Cooked yield & per-100 g macros (skillet, weighed 2027-01-01)
+- ~937 g total raw ingredients (including broth) → **810 g cooked** (86.4%)
+- **Per 100 g cooked:** **95 kcal · 14.0 g protein · 4.3 g carbs · 2.2 g fat · 0.9 g fiber**
+- **Half batch (405 g):** 383 kcal · 56.5 P / 17.5 C / 9.0 F · 3.7 g fiber
 
 ## Side: Air-Fried Whole Sweet Potato
 - ~600 g raw (USDA): **516 kcal · 9.4 P / 120.6 C / 0.3 F · 18.0 g fiber**

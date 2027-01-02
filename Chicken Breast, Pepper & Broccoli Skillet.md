@@ -22,7 +22,7 @@ Cubed chicken breast sautéed with peppers and onion, finished in a quick broth-
 5. Optional: thicken the sauce with 1 tsp cornstarch (mixed with a splash of water) and finish with a little honey.
 
 ## Running Cooked-Yield Reference
-- **Cooked yield:** not yet weighed.
+- **Cooked yield:** **~86%** of total raw ingredients including broth (2027-01-01: ~937 g → 810 g; 95 kcal · 14.0P / 4.3C / 2.2F per 100 g cooked).
 
 ## Flavor Variations
 - **2027-01-01:** Traeger rub + poultry herbs, Dijon + extra-hot honey pan sauce, thickened with cornstarch and finished with 4 g honey — [batch log](batches/2027-01-01%20Chicken%20Breast%2C%20Pepper%20%26%20Broccoli%20Skillet.md).
