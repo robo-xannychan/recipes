@@ -37,4 +37,6 @@ Notes: Bell pepper color wasn't specified, so red was used (green would be ~6 kc
 
 ## Side: Air-Fried Whole Sweet Potato
 - ~600 g raw (USDA): **516 kcal · 9.4 P / 120.6 C / 0.3 F · 18.0 g fiber**
-- Cooked weight pending (the Dec 28 whole sweet potato had a 76.3% yield).
+- ~600 g raw → **482 g cooked** (80.3%)
+- **Per 100 g cooked:** **107 kcal · 2.0 g protein · 25.0 g carbs · 0.1 g fat · 3.7 g fiber**
+- **Half (241 g):** 258 kcal · 4.7 P / 60.3 C / 0.2 F · 9.0 g fiber
