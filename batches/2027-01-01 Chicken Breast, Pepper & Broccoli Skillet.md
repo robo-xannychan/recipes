@@ -1,0 +1,33 @@
+---
+type: batch
+date: 2027-01-01
+base: "Chicken Breast, Pepper & Broccoli Skillet"
+variation: "Traeger rub, Dijon + extra-hot honey"
+---
+# 2027-01-01 — Chicken Breast, Pepper & Broccoli Skillet
+
+[Base Recipe](../Chicken%20Breast%2C%20Pepper%20%26%20Broccoli%20Skillet.md)
+
+Served with ~600 g sweet potato roasted whole in the air fryer (see the side section below).
+
+## Ingredients (skillet)
+
+| Ingredient | Amount | kcal | P | C | F | Fiber |
+|---|---|---|---|---|---|---|
+| Chicken breast, boneless skinless (USDA raw) | 472 g | 566 | 106.2 | 0 | 12.4 | 0 |
+| Bell pepper (USDA red, raw) | 108 g | 28 | 1.1 | 6.5 | 0.3 | 2.3 |
+| Onion (USDA raw) | 90 g | 36 | 1.0 | 8.4 | 0.1 | 1.5 |
+| Avocado oil | 1 tsp (4.5 g) | 40 | 0 | 0 | 4.5 | 0 |
+| Minced garlic (3 g in seasoning + 5 g in pan) | 8 g | 12 | 0.5 | 2.6 | 0 | 0.2 |
+| Reduced-sodium chicken broth (estimate) | 115 mL | 5 | 0.5 | 0.5 | 0 | 0 |
+| Dijon mustard (USDA) | 5 g | 5 | 0.2 | 0.3 | 0.2 | 0 |
+| Mike's Hot Honey Extra Hot (honey estimate) | 3 g | 9 | 0 | 2.5 | 0 | 0 |
+| Broccoli florets (USDA raw) | 125 g | 43 | 3.5 | 8.3 | 0.5 | 3.3 |
+| Garlic powder, Traeger rub, MSG, poultry herbs, salt, pepper | unmeasured | ~0 | 0 | 0 | 0 | 0 |
+| **Total (skillet)** | **cooked weight pending** | **744** | **113.0** | **29.1** | **18.0** | **7.3** |
+
+Notes: Bell pepper color wasn't specified, so red was used (green would be ~6 kcal less). Sodium from the rub, salt, and MSG isn't counted.
+
+## Side: Air-Fried Whole Sweet Potato
+- ~600 g raw (USDA): **516 kcal · 9.4 P / 120.6 C / 0.3 F · 18.0 g fiber**
+- Cooked weight pending (the Dec 28 whole sweet potato had a 76.3% yield).

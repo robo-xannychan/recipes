@@ -14,6 +14,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [Air-Fried Green Beans & Peppers](Air-Fried%20Green%20Beans%20%26%20Peppers.md)
 - [Beefy Tteokbokki (TJ's Tteok Bok Ki + beef and veg)](Beefy%20Tteokbokki.md)
 - [Buttered Black Pepper Potatoes](Buttered%20Black%20Pepper%20Potatoes.md)
+- [Chicken Breast, Pepper & Broccoli Skillet](Chicken%20Breast%2C%20Pepper%20%26%20Broccoli%20Skillet.md)
 - [Chicken Sausage & Cabbage Stir-Fry](Chicken%20Sausage%20%26%20Cabbage%20Stir-Fry.md)
 - [Extra Special Cheddar Bay Biscuits (boxed)](Extra%20Special%20Cheddar%20Bay%20Biscuits.md)
 - [Garlic Green Beans with Taco Beef](Garlic%20Green%20Beans%20with%20Taco%20Beef.md)
@@ -83,6 +84,7 @@ Shared recipes with macros (per 100 g cooked and per serving). Synced from Patri
 - [2026-12-26 Pan-Steamed Broccoli](batches/2026-12-26%20Pan-Steamed%20Broccoli.md)
 - [2026-12-26 Roast Split Chicken](batches/2026-12-26%20Roast%20Split%20Chicken.md)
 - [2026-12-29 Maple-Glazed Pork Tenderloin](batches/2026-12-29%20Maple-Glazed%20Pork%20Tenderloin.md)
+- [2027-01-01 Chicken Breast, Pepper & Broccoli Skillet](batches/2027-01-01%20Chicken%20Breast%2C%20Pepper%20%26%20Broccoli%20Skillet.md)
 
 ## Nutrition labels
 
